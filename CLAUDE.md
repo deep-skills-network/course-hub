@@ -3,7 +3,7 @@
 This file tells Claude how to work in this repository and its sibling course repos.
 
 ## Context
-- This is the public front door of the Deep Skill Networks AI Engineering & FDE Program.
+- This is the public front door of the Deep Skills Network AI Engineering & FDE Program.
 - Audience: experienced software engineers. Write for peers: direct, precise, no hype, no filler.
 - The mentor's planning knowledge base (program blueprint, module catalog, failure library, templates) lives in the mentor's Claude project, and the build plan (module specs, decisions, roadmap) lives in the mentor's local course plan. Neither is in this repo. Ask for the relevant file if a task depends on it.
 

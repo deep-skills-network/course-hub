@@ -1,4 +1,4 @@
-# Deep Skill Networks — AI Engineering & FDE Program
+# Deep Skills Network — AI Engineering & FDE Program
 
 A production-first program for **experienced software engineers** moving into AI roles: Forward Deployed Engineer (FDE), AI Engineer, LLM Engineer, MLOps/LLMOps, and AI Platform/SRE.
 

@@ -1,6 +1,6 @@
 # Repository map
 
-All course code lives in the [`deep-skill-networks`](https://github.com/deep-skill-networks) GitHub organization. Each repository is small enough to clone and finish in a sitting or a week. There is deliberately no single giant repo.
+All course code lives in the [`deep-skills-network`](https://github.com/deep-skills-network) GitHub organization. Each repository is small enough to clone and finish in a sitting or a week. There is deliberately no single giant repo.
 
 Repositories marked *planned* don't exist yet. Course repositories are private to enrolled learners, so they're written without links; you'll get access when you enrol. `shared-toolkit` is public: anyone can read and install it.
 
@@ -18,7 +18,7 @@ Repositories marked *planned* don't exist yet. Course repositories are private t
 | `m07-drift-and-online-evals` | M07 | Learners | Planned |
 | `m08-fde-in-practice` | M08 | Learners | Planned |
 | `capstone-template` | Template your capstone repository is created from; you tag milestones `ms0`–`ms8` as you reach them | Learners | Live |
-| [`shared-toolkit`](https://github.com/deep-skill-networks/shared-toolkit) | Reusable eval harness, tracing setup, Terraform modules, fault-injection library, practice fault packs, quiz exporter | Public | Live |
+| [`shared-toolkit`](https://github.com/deep-skills-network/shared-toolkit) | Reusable eval harness, tracing setup, Terraform modules, fault-injection library, practice fault packs, quiz exporter | Public | Live |
 
 Instructor-only repositories (solutions, graded quizzes, hidden tests and game-day scenarios) also exist and are private.
 
@@ -43,7 +43,7 @@ Each lab folder has its own starting point, so you can start any lab even if you
 
 ## How learner access works
 
-- **Your repositories are created for you.** When you enrol (cohort) or buy a course (self-paced), we create your own private copies inside the `deep-skill-networks` organization: one for each pre-work and module repository, plus your capstone, named `<course-repo>-<cohort>-<your-github-username>`. You get write access; there's nothing to fork or set up.
+- **Your repositories are created for you.** When you enrol (cohort) or buy a course (self-paced), we create your own private copies inside the `deep-skills-network` organization: one for each pre-work and module repository, plus your capstone, named `<course-repo>-<cohort>-<your-github-username>`. You get write access; there's nothing to fork or set up.
 - **You submit by pull request.** Open one pull request per lab or milestone. Put a one-line note on any significant AI assistance in the description.
 - **Feedback is instant; grading is automatic.** Public tests run on every push so you can see how you're doing. The official grade comes from a separate grader that also runs hidden tests; the result is posted as a comment on your pull request, usually within an hour, and recorded in the learning platform.
 - **What you keep.** After the course you may copy your capstone to your own account and make it public for your portfolio. Lab repositories stay private so solutions don't circulate.

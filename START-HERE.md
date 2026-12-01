@@ -7,14 +7,14 @@ Your path through the program, step by step. It uses week numbers; your batch ti
 | Place | What you do there |
 |---|---|
 | **The learning platform** ([learn.sanjaynegi.in](https://learn.sanjaynegi.in)) | **WORKSHOPS:** your live sessions and their Zoom links. **COURSES:** session recordings, the week's videos and notes, and links to the weekly quizzes |
-| **GitHub** (`deep-skill-networks` org) | Do the labs and your capstone in **your own private repositories**, open pull requests, get feedback and grades |
+| **GitHub** (`deep-skills-network` org) | Do the labs and your capstone in **your own private repositories**, open pull requests, get feedback and grades |
 | **This repository** (`course-hub`) | Read the syllabus, setup guides, policies, glossary, radar and case library |
 
-Your own repositories are created for you, named `<course-repo>-<cohort>-<your-github-username>`; for example, `prework-ml-foundations-cohort-2027-01-asha-dev`. Find them under your GitHub invitations, or in the `deep-skill-networks` organisation's repository list once you've accepted.
+Your own repositories are created for you, named `<course-repo>-<cohort>-<your-github-username>`; for example, `prework-ml-foundations-cohort-2027-01-asha-dev`. Find them under your GitHub invitations, or in the `deep-skills-network` organisation's repository list once you've accepted.
 
 ## Step 1 — Before pre-work opens (about 1 hour)
 1. Sign in to the [learning platform](https://learn.sanjaynegi.in) with the phone number you enrolled with (you'll get a one-time code). Check that you see your sessions under **WORKSHOPS** and the course under **COURSES**.
-2. Send your GitHub username when you enrol, and **accept the invitation** to the `deep-skill-networks` organisation.
+2. Send your GitHub username when you enrol, and **accept the invitation** to the `deep-skills-network` organisation.
 3. Read [setup/prerequisites.md](setup/prerequisites.md): accounts, machine, tools.
 4. Read [setup/api-keys-and-costs.md](setup/api-keys-and-costs.md): how to keep spending near ₹0.
 5. Create an **AWS account** with a billing alert (the capstone deploys to AWS).

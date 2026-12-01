@@ -78,7 +78,7 @@ Please be realistic about time. Both formats ask for about **7–9 hours per wee
 
 Batches, timings and fees are on the [program page](https://sanjaynegi.in/programs/).
 
-Found a mistake or a broken link? [Open an issue](https://github.com/deep-skill-networks/course-hub/issues/new/choose). Corrections from learners are welcome and credited.
+Found a mistake or a broken link? [Open an issue](https://github.com/deep-skills-network/course-hub/issues/new/choose). Corrections from learners are welcome and credited.
 
 ---
 

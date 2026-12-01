@@ -11,7 +11,7 @@ You do **not** need prior ML, Docker, Kubernetes or Terraform experience. The pr
 ## Accounts
 | Account | Why | Notes |
 |---|---|---|
-| GitHub | All course code, labs and autograding | You'll be added to your cohort's team in the `deep-skill-networks` org. Send us your GitHub username. |
+| GitHub | All course code, labs and autograding | You'll be added to your cohort's team in the `deep-skills-network` org. Send us your GitHub username. |
 | AWS | Deploying your capstone (container on Lambda, region `ap-south-1`) | Light course use usually stays within the free tier; check current free-tier terms. Set a billing alert on day one (the capstone template also creates one). |
 | At least one LLM API provider | Labs that need a frontier model | Optional for many labs, thanks to local models. See [API keys and costs](api-keys-and-costs.md). |
 

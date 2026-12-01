@@ -1,4 +1,4 @@
-# Conventions for Claude sessions in the deep-skill-networks org
+# Conventions for Claude sessions in the deep-skills-network org
 
 This file tells Claude how to work in this repository and its sibling course repos.
 

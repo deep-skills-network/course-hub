@@ -7,6 +7,7 @@ Assessments here exist mainly to help you learn. Retrieval practice and feedback
 | Component | When | Weight | How it's assessed |
 |---|---|---|---|
 | Diagnostic pre-test | Before week 1 | 0% | 30 questions; repeated at the end to measure your progress |
+| Pre-work readiness checks (P1, P2) and capstone `ms0` | Aim for the end of week 2 | 0% | The grader comments feedback on your pull request. Recommended, because your capstone builds on these skills; any gaps are reviewed together in the week 2 sessions |
 | Live session check-ins | Every session | 0% | Short polls, for participation and feedback |
 | Weekly quizzes | Weekly | 15% | 10–12 scenario questions, two attempts (best counts), including three review items from earlier modules. Scored instantly |
 | Labs | Weekly | 20% | Autograded with public and hidden tests; pass/fail with credit for stretch goals |
@@ -39,7 +40,7 @@ Grading is automatic so you get feedback fast, whatever the time of day.
 
 - Cohort milestones are due at the end of their module's second week. Self-paced learners on a monthly start date get weekly soft deadlines.
 - You can resubmit a lab as often as you like until the deadline.
-- One no-questions-asked extension of one week is available per learner per course. Use the extension form in the learning platform; it applies automatically.
+- One no-questions-asked extension of one week is available per learner: once during the cohort program, or once per course for self-paced learners. Use the extension form in the learning platform; it applies automatically.
 - If you miss a deadline or two sessions in a row, you'll get an automatic reminder, then a nudge from your pod buddy. If it happens again, the mentor will get in touch. That's support, not a penalty.
 
 ## Using AI tools

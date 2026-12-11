@@ -24,6 +24,7 @@ Terms used across the course. Short definitions here; each is taught properly in
 | **Game day** | A planned exercise where faults are injected into a running system to practise detection and response | M08 |
 | **Groundedness / faithfulness** | Whether an answer is supported by the retrieved sources | M03 |
 | **Guardrails** | Checks on inputs and outputs: validation, PII redaction, topic limits, policy enforcement | M06 |
+| **Guild** | Twelve months of fortnightly group sessions after the cohort program: architecture reviews, incident teardowns, radar briefings and demos | After the program |
 | **Hallucination** | Fluent output that isn't supported by facts or sources | M01 |
 | **Harness** | The code around a model: the agent loop, context assembly, tools, retries, verification | M04 |
 | **Hidden tests** | Autograder tests you can't see, run by the official grader so that passing reflects the skill rather than the visible tests | All |
@@ -41,12 +42,13 @@ Terms used across the course. Short definitions here; each is taught properly in
 | **Online eval** | Evaluating a sample of real production traffic continuously | M07 |
 | **OpenTelemetry (OTel)** | Open standard for traces, metrics and logs; includes GenAI conventions | M06 |
 | **p95 / p99** | The latency (or other value) that 95% / 99% of requests stay under; better than averages for user experience | M02, M06 |
-| **Pod** | A fixed group of 4–5 learners who review each other's work and keep each other on track, through the alumni year | All |
+| **Pod** | A fixed group of 4–5 learners who review each other's work and keep each other on track, through the program and the Guild | All |
 | **Postmortem** | A blameless written analysis of an incident with action items | M07 |
 | **Prompt injection** | Input that makes a model follow an attacker's instructions. *Indirect* injection arrives through content such as documents or web pages. | M06 |
 | **Quantisation** | Storing model weights at lower precision to cut memory and cost, with some quality trade-off | M01, M05 |
 | **RAG** | Retrieval-augmented generation: retrieving relevant content and giving it to the model as context | M03 |
 | **Re-ranking** | A second, more precise model reorders retrieved results | M03 |
+| **Readiness check** | The final lab of each pre-work course (`p1-gate`, `p2-gate`). The grader gives feedback; it isn't scored, but your capstone builds on it | P1, P2 |
 | **Recall@k** | The share of relevant items that appear in the top *k* retrieved results | M03 |
 | **Red-teaming** | Deliberately attacking your own system (for example with prompt injection) to find weaknesses before someone else does | M06 |
 | **Runbook** | Step-by-step instructions for handling a known type of incident | M07 |

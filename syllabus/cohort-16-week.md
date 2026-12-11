@@ -14,14 +14,14 @@
 
 Live sessions are split into two 90-minute sessions where possible.
 
-## Pre-work (2–3 weeks, gated)
+## Pre-work (2–3 weeks, with readiness checks)
 
-| Module | Focus | Gate |
+| Module | Focus | Readiness check (not scored) |
 |---|---|---|
 | P1 Infra bootcamp | Docker, GitHub Actions, Terraform on AWS, Kubernetes basics (on a local kind cluster) | Write a production-grade Dockerfile and Kubernetes manifests; the grader deploys them and checks `/health` end to end |
 | P2 ML foundations | Baselines, macro and per-language metrics, word vs character features, leakage, time-based evaluation | The leakage trap: find why a "98% accurate" model fails in production, and report the honest number |
 
-Capstone milestone `ms0`: your capstone repository with CI green and its skeleton deployed to AWS. The P1 and P2 gates and `ms0` are due at the end of week 2. [START-HERE.md](../START-HERE.md) shows the order.
+Capstone milestone `ms0`: your capstone repository with CI green and its skeleton deployed to AWS. Aim to finish the readiness checks and `ms0` by the end of week 2; anything still open is reviewed together in the week 2 sessions. [START-HERE.md](../START-HERE.md) shows the order.
 
 ## Weeks 1–16
 

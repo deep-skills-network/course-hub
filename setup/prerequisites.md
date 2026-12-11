@@ -37,4 +37,4 @@ The dev container in each lab repository includes everything a lab needs, so loc
 - [ ] A lab repository opens in a dev container (locally or in Codespaces)
 - [ ] A local model answers a prompt via Ollama, **or** an API key is set up with a spending limit
 - [ ] AWS account created with a billing alert
-- [ ] P1 and P2 started (the gates and `ms0` are due at the end of week 2)
+- [ ] P1 and P2 started (aim to finish them and `ms0` by the end of week 2)

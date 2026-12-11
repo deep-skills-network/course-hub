@@ -1,61 +1,100 @@
 # Start here
 
-Your path through the program, step by step. It uses week numbers; your batch timings are on the [program page](https://sanjaynegi.in/programs/), and your live session links and dates are on the learning platform.
+Welcome to the AI Engineering & FDE Program. This page is your guide for the whole program: what to do first, how pre-work and each week work, and where to get help. It takes about 10 minutes to read; keep it bookmarked.
+
+> This program is built for experienced engineers, in small batches. By the end you'll be able to walk into a client, scope an AI problem, pick the cheapest approach that works, deploy it reproducibly, prove it works with evaluations, notice when it degrades, and lead the response when it does.
+> — Sanjay Negi, your mentor
+
+## Your first 30 minutes
+1. **Sign in to the learning platform.** Go to [sanjaynegi.in](https://sanjaynegi.in) and click **Login** at the top right; it opens the learning platform in a new tab. Sign in with the phone number you enrolled with and the one-time code you receive. Bookmark sanjaynegi.in: it's your way in every time. (Direct link, if you ever need it: [learn.sanjaynegi.in](https://learn.sanjaynegi.in).)
+2. **Check what you can see.** Your live sessions and their Zoom links are under **WORKSHOPS**; the program, recordings and quizzes are under **COURSES**.
+3. **Join your batch's WhatsApp group.** You'll be added after enrolment. Announcements are posted there and on the learning platform.
+4. **Send your GitHub username** in the WhatsApp group, then **accept the email invitation** to the `deep-skills-network` organization on GitHub. Your private repositories are created for you after that.
+
+That's all you need to do today. Everything else on this page you can do at your own pace.
+
+## Words you'll see
+| Term | Meaning |
+|---|---|
+| **Cohort** | Everyone who starts the program together. Your cohort runs for 16 weeks |
+| **Batch** | Your group within the cohort, with its own live session times (up to 15 people). You stay in one batch throughout |
+| **Pod** | A small group of 4–5 learners in your batch who review each other's work and keep each other going |
+| **Module (M01–M08)** | One two-week block of the program, with its own lab repository |
+| **Pre-work (P1, P2)** | Two short preparation courses before week 1: **P1** infrastructure (Docker, CI, Terraform on AWS, Kubernetes) and **P2** ML foundations (baselines and honest evaluation) |
+| **Readiness check** | The final lab of P1 and of P2 (the `p1-gate` and `p2-gate` folders). It shows you, and us, that you're ready for week 1. You get the grader's feedback on it, but it isn't part of your score |
+| **Capstone** | One AI system you build step by step across the whole program, deploy to AWS, and present at the end. It's the centerpiece of your portfolio |
+| **Milestone (`ms0`–`ms8`)** | A checkpoint in your capstone, roughly every two weeks. `ms0` sets up the repository and deploys a first skeleton |
+| **Failure clinic** | A live session segment where we diagnose a realistic production failure together |
+| **Game day** | Near the end: faults are injected into your own running system, and you detect and fix them |
+| **Guild** | Twelve months after the program: fortnightly group sessions on architecture, incidents and new patterns |
+
+The [glossary](glossary.md) has the technical terms.
 
 ## Where things live
-
 | Place | What you do there |
 |---|---|
-| **The learning platform** ([learn.sanjaynegi.in](https://learn.sanjaynegi.in)) | **WORKSHOPS:** your live sessions and their Zoom links. **COURSES:** session recordings, the week's videos and notes, and links to the weekly quizzes |
-| **GitHub** (`deep-skills-network` org) | Do the labs and your capstone in **your own private repositories**, open pull requests, get feedback and grades |
-| **This repository** (`course-hub`) | Read the syllabus, setup guides, policies, glossary, radar and case library |
+| **The learning platform** (via [sanjaynegi.in](https://sanjaynegi.in) → **Login**) | **WORKSHOPS:** live sessions and Zoom links. **COURSES:** recordings, the week's videos and notes, quizzes, and forms such as extensions |
+| **Your batch's WhatsApp group** | Announcements, questions, and arranging office hours |
+| **GitHub** (`deep-skills-network` organization) | Your labs and your capstone, in **your own private repositories**. You open pull requests there and receive feedback |
+| **This repository** (`course-hub`) | The syllabus, setup guides, policies, glossary, technology radar and case library |
 
-Your own repositories are created for you, named `<course-repo>-<cohort>-<your-github-username>`; for example, `prework-ml-foundations-cohort-2027-01-asha-dev`. Find them under your GitHub invitations, or in the `deep-skills-network` organisation's repository list once you've accepted.
+Your private repositories are named `<course-repository>-<cohort>-<your-github-username>`; for example, `prework-ml-foundations-cohort-2027-01-asha-dev`. Find them in your GitHub invitations, or in the `deep-skills-network` organization's repository list once you've accepted.
 
-## Step 1 — Before pre-work opens (about 1 hour)
-1. Sign in to the [learning platform](https://learn.sanjaynegi.in) with the phone number you enrolled with (you'll get a one-time code). Check that you see your sessions under **WORKSHOPS** and the course under **COURSES**.
-2. Send your GitHub username when you enrol, and **accept the invitation** to the `deep-skills-network` organisation.
-3. Read [setup/prerequisites.md](setup/prerequisites.md): accounts, machine, tools.
-4. Read [setup/api-keys-and-costs.md](setup/api-keys-and-costs.md): how to keep spending near ₹0.
-5. Create an **AWS account** with a billing alert (the capstone deploys to AWS).
-6. Read the [assessment policy](assessments/policy.md), so you know how grading, extensions and AI-tool use work.
+## How we support you
+- **A small batch and a pod.** You're never working alone.
+- **Questions, any time.** Ask in your batch's WhatsApp group or on the learning platform. Someone in your pod, or your mentor, will help.
+- **Office hours.** Your batch agrees the timing with your mentor.
+- **Fast feedback.** Lab feedback runs on every push, and submissions are graded automatically, usually within an hour.
+- **Recordings for life.** Every live session is recorded and stays available to you under COURSES.
+- **The Guild.** Twelve months of continued sessions after the program.
 
-## Step 2 — Pre-work (2–3 weeks before week 1)
-Do these in order, in your own copies:
+## Before week 1: pre-work and setup
+**Why:** week 1 starts straight on AI engineering, and your capstone is deployed with the same tools. Pre-work makes sure your tools and foundations are ready, so the live sessions can go deeper. You don't need prior ML, Docker, Kubernetes or Terraform experience: the labs teach them step by step.
 
-| Order | Repository | What you do | Ends with |
+### Setup (about 1 hour)
+1. Read [setup/prerequisites.md](setup/prerequisites.md): accounts, machine and tools. Every lab also opens in a ready-made **dev container** (a pre-configured development environment in VS Code or GitHub Codespaces), so you install very little yourself.
+2. Read [setup/api-keys-and-costs.md](setup/api-keys-and-costs.md): how to keep spending near ₹0.
+3. Create an **AWS account** with a billing alert. Your capstone deploys to AWS, and light course use normally stays within the free tier.
+4. Read the [assessment policy](assessments/policy.md): how grading, extensions and the use of AI tools work.
+
+### Pre-work (do these in order, in your own repositories)
+| Order | Repository | What you do | Time |
 |---|---|---|---|
-| 1 | `prework-infra-bootcamp` (P1) | Labs P1.1–P1.4: Docker, CI, Terraform on AWS, Kubernetes | **P1 gate** |
-| 2 | `prework-ml-foundations` (P2) | Labs P2.1–P2.2: baselines, honest metrics | **P2 gate** (the leakage trap) |
-| 3 | your capstone repository | Follow its README and `docs/deploy-aws.md` | Milestone **`ms0`** |
+| 1 | `prework-infra-bootcamp` (**P1**) | Labs P1.1–P1.4, then the P1 readiness check | 8–12 hours |
+| 2 | `prework-ml-foundations` (**P2**) | Labs P2.1–P2.2, then the P2 readiness check, which is about spotting a model that only *looks* accurate | 8–12 hours |
+| 3 | Your capstone repository | Follow its README to set it up and deploy its skeleton: milestone **`ms0`** | A few hours |
+| — | Learning platform → COURSES | The **diagnostic quiz**: 30 questions, not scored. You take it again at the end, so you can see how far you've come | About 30 minutes |
 
-Each repository's README tells you how to open it in a dev container and which lab comes first. The two gates and `ms0` are due at the end of **week 2**, because pre-work spans the year-end holidays. Starting early makes week 1 far easier.
+Each repository's README tells you how to open it and which lab comes first.
 
-## Step 3 — Every week of the 16 (7–9 hours)
+**About timing.** Aim to finish pre-work by the **end of week 2**; your cohort's exact date is on the learning platform. It overlaps the start of the program on purpose, because pre-work spans the year-end holidays. If you haven't finished by then, that's fine: keep going, mention it in your WhatsApp group, and we'll review pre-work together in the week 2 sessions and plan any remaining steps with you. The readiness checks and `ms0` aren't part of your score. We recommend completing them because your capstone uses exactly these skills.
 
+## Every week (7–9 hours: 3 live, the rest at your own pace)
 | When | Where | What |
 |---|---|---|
-| Before your first session of the week | Learning platform → COURSES | Watch the week's short videos or notes; answer the check questions |
-| Your batch's live sessions | Learning platform → WORKSHOPS (Zoom); recordings appear under COURSES | Concepts, design exercises and a failure clinic, with your pod |
-| During the week | Your module lab repository on GitHub | Do the week's lab; open a pull request; the **Feedback** check runs on every push |
-| During the week | Learning platform → COURSES | Take the weekly quiz: two attempts, best counts, explanations on submit |
-| Every two weeks | Your capstone repository | Open the milestone pull request (`ms1`–`ms8`); your pod-mate reviews it |
-| Sunday 23:59 IST after the week | — | Lab, quiz and any milestone due |
+| Before your first session of the week | Learning platform → COURSES | Watch the week's short videos or read the notes; answer the check questions |
+| Your batch's live sessions | Learning platform → WORKSHOPS (Zoom) | Concepts, design exercises and a failure clinic, with your pod. Recordings appear under COURSES |
+| During the week | Your module's lab repository on GitHub | Do the week's lab and open a pull request. Public tests run on every push, so you get feedback as you work |
+| During the week | Learning platform → COURSES | Take the weekly quiz: two attempts, best counts, explanations as soon as you submit |
+| Every two weeks | Your capstone repository | Open the milestone pull request (`ms1`–`ms8`); a member of your pod reviews it |
+| Sunday 23:59 IST after the week | — | The week's lab, quiz and any milestone are due |
 
-**Submitting:** open a pull request, add the label `submit`, and put one line in the description about any significant AI help. The course grader comments your result on the pull request, usually within an hour. You can push fixes and resubmit until the deadline.
+**Submitting a lab or milestone:** open a pull request, add the label `submit`, and add one line in the description about any significant AI help. The course grader runs the official tests, including hidden ones on inputs you haven't seen, and posts your result as a comment, usually within an hour. You can push fixes and resubmit until the deadline.
 
-**Falling behind?** Use your one no-questions-asked extension per course (form linked on the learning platform), watch the recording, and ask in your batch channel. If you miss a deadline you'll get an automatic reminder, then a nudge from your pod buddy. That's support, not a penalty.
+**If you fall behind:**
+- You have **one no-questions-asked one-week extension** to use during the program, on any lab, quiz or milestone. Use the form under COURSES.
+- If you miss a session, watch the recording and post your question in the WhatsApp group.
+- If a deadline passes, you'll get a friendly reminder and a check-in from your pod. That's support, not a penalty.
 
-## Step 4 — Weeks 15–16
-A **game day** on your own deployed system, then your **capstone defense**: a recorded client pitch plus a live Q&A and incident. See the [syllabus](syllabus/cohort-16-week.md).
+## Weeks 15–16: game day and capstone defense
+A **game day** on your own deployed system, then your **capstone defense**: a recorded client pitch, then live Q&A and a short incident. See the [syllabus](syllabus/cohort-16-week.md).
 
-## Step 5 — After the course
-The **alumni year**: fortnightly sessions for 12 months covering architecture reviews, incident teardowns, radar briefings and demos. You may copy your capstone to your own GitHub account and make it public for your portfolio.
-
-## Self-paced (SP1–SP4) instead of the cohort?
-**Coming soon.** Until it opens, [join the free community](https://learn.sanjaynegi.in/l/adff39aacd) for free bootcamps and early access.
-
-Same repositories, your own pace. Follow the [self-paced syllabus](syllabus/self-paced-sp1-sp4.md): sign in to the learning platform, find your course under **COURSES**, then work through the course's weeks in order. Each week has videos, a lab, incident replays, a quiz and a mini-capstone task. The P1 and P2 pre-work self-checks are free.
+## After the program: the Guild
+Twelve months of fortnightly group sessions, about 26 in all, with architecture reviews, incident teardowns, technology radar briefings and demos. You may also copy your capstone to your own GitHub account and make it public for your portfolio.
 
 ## Keep handy
-[Syllabus](syllabus/README.md) · [Repository map](repos.md) · [Glossary](glossary.md) · [Technology radar](radar/README.md) · [Case library](case-library/README.md)
+[Syllabus](syllabus/README.md) · [Glossary](glossary.md) · [Repository map](repos.md) · [Technology radar](radar/README.md) · [Case library](case-library/README.md)
+
+---
+
+*Not enrolled in a cohort?* A self-paced version (SP1–SP4) is coming soon. Until it opens, [join the free community](https://learn.sanjaynegi.in/l/adff39aacd) for free bootcamps and early access.

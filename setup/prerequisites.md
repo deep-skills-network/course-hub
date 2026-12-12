@@ -26,7 +26,7 @@ You do **not** need prior ML, Docker, Kubernetes or Terraform experience. The pr
 | Git | Version control |
 | VS Code (or another editor with dev container support) | Opening labs in a ready-made environment |
 | Docker Desktop, Podman, or Rancher Desktop | Running containers and dev containers locally |
-| Python 3.11+ and `uv` (or `pip`) | Running labs outside the container |
+| [uv](https://docs.astral.sh/uv/) | Running labs outside the container. It installs the right Python (3.13) and each repo's locked dependencies with `uv sync` |
 | Ollama (or another local model runner) | Free local-model path for labs |
 | Terraform, `kubectl`, kind, AWS CLI | Introduced in P1; installed inside the dev container too |
 

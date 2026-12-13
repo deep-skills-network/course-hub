@@ -9,14 +9,15 @@ Repositories marked *planned* don't exist yet. Course repositories are private t
 | `course-hub` (this repo) | Program overview, syllabus, setup, radar, case library | Public | Live |
 | `prework-infra-bootcamp` | P1: Docker, GitHub Actions, Terraform on AWS, Kubernetes (kind); four practice labs and the P1 readiness check | Learners | Live |
 | `prework-ml-foundations` | P2: classical ML baselines, per-language metrics, leakage; two practice labs and the P2 readiness check | Learners | Live |
-| `m01-llm-internals-and-framing` | M01 labs, notes, quizzes | Learners | Planned |
-| `m02-ml-vs-genai-baselines` | M02 | Learners | Planned |
+| `m01-llm-internals-and-framing` | M01: four labs, handouts, incident replays, session outlines | Learners | Live |
+| `m02-ml-vs-genai-baselines` | M02: three labs, handouts, incident replays, session outlines | Learners | Live |
 | `m03-rag-done-right` | M03 | Learners | Planned |
 | `m04-evals-and-agents` | M04 | Learners | Planned |
 | `m05-llmops-cicd` | M05 | Learners | Planned |
 | `m06-observability-guardrails` | M06 | Learners | Planned |
 | `m07-drift-and-online-evals` | M07 | Learners | Planned |
 | `m08-fde-in-practice` | M08 | Learners | Planned |
+| `ai-engineering-handbook` | The companion book: detailed chapters, one-page quick-revision notes and session notes for every module, released 1–2 weeks before each session. Read it directly; no copy needed | Learners | Live |
 | `capstone-template` | Template your capstone repository is created from; you tag milestones `ms0`–`ms8` as you reach them | Learners | Live |
 | [`shared-toolkit`](https://github.com/deep-skills-network/shared-toolkit) | Reusable eval harness, tracing setup, Terraform modules, fault-injection library, practice fault packs, quiz exporter | Public | Live |
 | [`masterclass-why-ai-demos-fail`](https://github.com/deep-skills-network/masterclass-why-ai-demos-fail) | Masterclass demo: four production failures of a RAG assistant and the controls that fix them, with a learner guide and exercises | Public | Live |

@@ -37,6 +37,7 @@ The [glossary](glossary.md) has the technical terms.
 | **Your batch's WhatsApp group** | Announcements, questions, and arranging office hours |
 | **GitHub** (`deep-skills-network` organization) | Your labs and your capstone, in **your own private repositories**. You open pull requests there and receive feedback |
 | **This repository** (`course-hub`) | The syllabus, setup guides, policies, glossary, technology radar and case library |
+| **The handbook** (`ai-engineering-handbook` on GitHub) | The companion book: detailed chapters, one-page quick-revision notes and session notes. New chapters appear 1–2 weeks before their session; click **Watch** on the repository to be notified |
 
 Your private repositories are named `<course-repository>-<cohort>-<your-github-username>`; for example, `prework-ml-foundations-cohort-2027-01-asha-dev`. Find them in your GitHub invitations, or in the `deep-skills-network` organization's repository list once you've accepted.
 

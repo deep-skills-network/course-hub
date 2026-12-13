@@ -47,6 +47,19 @@ Please be realistic about time. Both formats ask for about **7–9 hours per wee
 | M07 | Post-production: drift, online evals, SRE for AI | Catch degradation before the client does; run an incident |
 | M08 | FDE in practice, game days & capstone defense | Run a client engagement end to end under pressure |
 
+## Agentic AI in this program
+
+Agents are taught as engineering, not as a separate track: you design them, measure them and defend them like any other production system.
+
+| Where | What you do with agents |
+|---|---|
+| **M04** (weeks 7–8) | Tools and structured outputs, agentic RAG and memory, durable state and human approval, multi-agent trade-offs. Capstone milestone `ms4` adds one agent or tool feature behind release-gating evals. |
+| **M06** (weeks 11–12) | Guardrails, prompt injection and excessive agency, tracing agent runs with OpenTelemetry. |
+| [`openai-agents-sdk`](https://github.com/deep-skills-network/openai-agents-sdk) | Public self-paced course: build, evaluate, secure and deploy one agentic research assistant, comparing six workflow patterns. |
+| Live bootcamps | `BC-11` Multi-Agent Systems with CrewAI, `BC-12` Deep Agents & Loop Engineering, `BC-13` Production AI Guardrails. Dates and registration are in the [community](https://learn.sanjaynegi.in/l/adff39aacd). |
+
+The [technology radar](radar/2026-Q4.md) tracks the OWASP Top 10 for Agentic Applications alongside the LLM Top 10.
+
 ## Who this is for
 
 - Software engineers, architects, SREs and tech leads with roughly 5+ years of experience.

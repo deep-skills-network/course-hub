@@ -2,7 +2,12 @@
 
 All course code lives in the [`deep-skills-network`](https://github.com/deep-skills-network) GitHub organization. Each repository is small enough to clone and finish in a sitting or a week. There is deliberately no single giant repo.
 
-Repositories marked *planned* don't exist yet. Course repositories are private to enrolled learners, so they're written without links; you'll get access when you enrol ([what enrolled learners get](README.md#what-enrolled-learners-get)). `shared-toolkit`, the masterclass demo and the OpenAI Agents SDK course are public: anyone can read, run and install them.
+Repositories marked *planned* don't exist yet. A repository name followed by **`**`** is real and private: the
+link works, but only once you're an enrolled or registered learner — everyone else sees GitHub's ordinary
+"page not found". [Register for the course →](https://sanjaynegi.in/programs/) to get access
+([what enrolled learners get](README.md#what-enrolled-learners-get)). Repositories not yet built are named
+without a link. `shared-toolkit`, the masterclass demo and the OpenAI Agents SDK course are public: anyone can
+read, run and install them.
 
 | Repository | Purpose | Visibility | Status |
 |---|---|---|---|
@@ -17,7 +22,8 @@ Repositories marked *planned* don't exist yet. Course repositories are private t
 | `m06-observability-guardrails` | M06 | Learners | Planned |
 | `m07-drift-and-online-evals` | M07 | Learners | Planned |
 | `m08-fde-in-practice` | M08 | Learners | Planned |
-| `ai-engineering-handbook` | The companion book, *Earn Its Place*: 21 chapters, quick-revision notes and a reference part, complete (v1.0); session notes added as each cohort runs. Read it directly; no copy needed | Learners | Live |
+| [`ai-engineering-handbook`](https://github.com/deep-skills-network/ai-engineering-handbook)`**` | The companion book, *Earn Its Place*: 21 chapters, quick-revision notes and a reference part, complete (v1.0); session notes added as each cohort runs. Read it directly; no copy needed | Learners | Live |
+| [`kesari-logistics-build`](https://github.com/deep-skills-network/kesari-logistics-build)`**` | Hands-on build companion to the handbook: build a production-grade RAG + multi-agent system from a greenfield project, one version at a time, matching the handbook's chapters. Self-directed and ungraded — no sessions, no grading, no deadline | Learners | Live |
 | `capstone-template` | Template your capstone repository is created from; you tag milestones `ms0`–`ms8` as you reach them | Learners | Live |
 | [`shared-toolkit`](https://github.com/deep-skills-network/shared-toolkit) | Reusable eval harness, tracing setup, Terraform modules, fault-injection library, practice fault packs, quiz exporter | Public | Live |
 | [`masterclass-why-ai-demos-fail`](https://github.com/deep-skills-network/masterclass-why-ai-demos-fail) | Masterclass demo: four production failures of a RAG assistant and the controls that fix them, with a learner guide and exercises | Public | Live |

@@ -6,6 +6,8 @@ Most AI courses stop at the demo. This one starts there. You will build a real s
 
 > **Graduate profile:** You can walk into a client, scope an AI problem, pick the cheapest adequate solution, deploy it reproducibly, prove it works with evals, detect when it degrades, and lead the incident response.
 
+This repository is the open front door: syllabus, setup guides, policies and the technology radar. The teaching material itself lives in private repositories for enrolled learners. **[See what's included](#what-enrolled-learners-get)** · **[Batches and timings](https://sanjaynegi.in/programs/?utm_source=github&utm_medium=course-hub&utm_campaign=readme-top)**
+
 ---
 
 ## What makes this program different
@@ -31,6 +33,30 @@ Most AI courses stop at the demo. This one starts there. You will build a real s
 | Details | [syllabus/cohort-16-week.md](syllabus/cohort-16-week.md) | [syllabus/self-paced-sp1-sp4.md](syllabus/self-paced-sp1-sp4.md) |
 
 Please be realistic about time. Both formats ask for about **7–9 hours per week** in total. Learners who plan for that finish; learners who plan for 3 usually don't.
+
+## What enrolled learners get
+
+This repository is public. Enrolling unlocks the private material, all of it built for hands-on work on one production system rather than slides to watch:
+
+| You get | What it is |
+|---|---|
+| **Private lab repositories, one per module** | Pre-work P1 and P2, then M01–M08, each copied into your own GitHub repository. Graded automatically, including hidden tests on inputs you haven't seen, with feedback on your pull request, usually within an hour. Released module by module as the cohort runs |
+| ***Earn Its Place*, the companion system-design handbook** | 21 chapters following one system from "is AI even the right tool?" to hand-over: the trade-offs, the numbers, the decision records, and a design exercise with a model answer at the end of every chapter. Plus one-page quick-revision notes and a reference part: checklists, cost worksheet, failure-mode catalogue |
+| **Session notes and handouts** | What to read before each live session, the handouts used in it, and notes added as your cohort runs |
+| **Weekly quizzes** | Scenario questions with an explanation for every answer; two attempts, best counts |
+| **Failure clinics and design cases** | Realistic production incidents to diagnose live, and system-design cases reviewed in your pod |
+| **Your capstone repository** | One system you build across all 16 weeks, deploy to AWS, defend to a "client", and keep for your portfolio |
+| **Live sessions, recorded for life** | 3 hours a week in a batch of up to 15; every session recorded and kept available to you |
+| **The Guild** | 12 months of fortnightly sessions after the program: architecture reviews, incident teardowns, radar briefings |
+
+<details>
+<summary>A look inside the handbook: chapter titles</summary>
+
+1. Is AI the right tool? · 2. What one LLM call really costs · 3. The first model in the system · 4. Context, attention and long prompts · 5. Three ways to read a message · 6. Facts from the system of record · 7. The cost and latency model · 8. Retrieval from first principles · 9. Grounded in the right contract · 10. Proving it works · 11. One message, three questions · 12. Letting it act · 13. A bounded agent · 14. Shipping changes safely · 15. Serving and capacity · 16. Seeing inside · 17. Attacks and guardrails · 18. When good systems decay · 19. When it breaks · 20. Earning its place, in reverse · 21. Handing over
+
+</details>
+
+**[Check batches, timings and fees →](https://sanjaynegi.in/programs/?utm_source=github&utm_medium=course-hub&utm_campaign=members-section)**
 
 ## Curriculum at a glance
 
@@ -89,7 +115,7 @@ The [technology radar](radar/2026-Q4.md) tracks the OWASP Top 10 for Agentic App
 
 ## Questions and corrections
 
-Batches, timings and fees are on the [program page](https://sanjaynegi.in/programs/).
+Batches, timings and fees are on the [program page](https://sanjaynegi.in/programs/?utm_source=github&utm_medium=course-hub&utm_campaign=questions).
 
 Found a mistake or a broken link? [Open an issue](https://github.com/deep-skills-network/course-hub/issues/new/choose). Corrections from learners are welcome and credited.
 

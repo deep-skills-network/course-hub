@@ -1,20 +1,27 @@
 # Cohort syllabus — 16 weeks, Live + Self-paced
 
-**Cohort size:** 15–25 · **Live:** 3 hrs/week · **Self-paced:** 4–6 hrs/week · **Pods:** 4–5 learners each
+**Batch size:** up to 15 · **Live:** 3 hrs/week · **Self-study:** 4–6 hrs/week · **Pods:** 4–5 learners each
 
 ## How a week works
 
-| Block | Length | What happens |
-|---|---|---|
-| Before the session | ~1 hr | Short videos (6–10 min each) and a reading. Concepts are learned here so live time is spent on judgment. |
-| Concept & architecture | 60 min | Trade-offs, whiteboarding, predict-then-reveal exercises |
-| Build / design review | 60 min | Live capstone work, or critique of learner designs |
-| Failure clinic | 60 min | A production incident, revealed in stages; pods race to diagnose it |
-| After the session | 3–5 hrs | Labs, capstone milestone, weekly quiz |
+About **7–9 hours a week: 3 hours live with your batch, 4–6 hours of self-study at your own pace.**
 
-Live sessions are split into two 90-minute sessions where possible.
+| Block | Live or self-study | Time | What happens |
+|---|---|---|---|
+| Before the sessions | Self-study | ~1 hr | Short notes and curated videos, so live time goes on judgment rather than definitions |
+| Session A | **Live** | 90 min | Concepts and architecture (predict-then-reveal, trade-offs), then a design exercise in your pod |
+| Session B | **Live** | 90 min | Build and design review, then a **failure clinic**: a production incident revealed in stages |
+| After the sessions | Self-study | 3–5 hrs | The week's lab, the weekly quiz (about 20 minutes), and every second week a capstone milestone |
 
-## Pre-work (2–3 weeks, with readiness checks)
+Batches with three 60-minute sessions cover the same blocks across three days.
+
+**The load isn't the same every week.** Milestone weeks (2, 4, 6 …) are heavier; weeks 15–16 add game days and your defense. A heavy week isn't falling behind.
+
+**Coding assistants change where your time goes, not how much thinking you do.** Once you've learned spec-driven development (we run a free bootcamp on it; dates are posted in the [community](https://learn.sanjaynegi.in/l/adff39aacd)), you'll use a coding assistant to write much of the implementation, and the hands-on part of self-study gets noticeably shorter. Specs, evaluations, code review and debugging stay yours, and that's where most of this program's self-study goes. Plan for the full hours until you've seen your own pace.
+
+**Code is still your responsibility.** You'll design more and type less, but you must be able to read, review, debug and defend every line you submit: design reviews and the defense test exactly that. If Python isn't yet comfortable for you, work through sessions 01–08 of the [Python to AI Engineering Bridge](https://github.com/sanjaynegi-ai/python-ai-engineering-bridge) at your own pace, ideally before week 3. It's written for experienced engineers coming from other languages, so it skips the basics you already know. (Sessions 09–16 cover LLM frameworks and RAG, which this program teaches in M03–M04; you can leave those.)
+
+## Pre-work (2–3 weeks, about 8–12 hours each for P1 and P2, with readiness checks)
 
 | Module | Focus | Readiness check (not scored) |
 |---|---|---|
@@ -46,6 +53,14 @@ In weeks 15–16 we inject faults into your running system without warning. You 
 
 See [assessments/policy.md](../assessments/policy.md) for weights and certification rules.
 
+## The handbook
+
+*Earn Its Place*, the companion book, follows one production system from first idea to hand-over in 21 chapters, with one-page quick-revision notes and a reference part. Read each part after its module, at your own pace: it's never required for a deadline.
+
 ## After the course: 12-month alumni phase
 
 Fortnightly sessions (about 26 in the year): production incident teardowns, architecture reviews, quarterly radar briefings and project demos. You'll continue with your pod and pick an alumni project track.
+
+---
+
+**Want to join a cohort?** Batches, timings and fees are on the [program page](https://sanjaynegi.in/programs/?utm_source=github&utm_medium=course-hub&utm_campaign=syllabus).

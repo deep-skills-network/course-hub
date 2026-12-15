@@ -1,7 +1,7 @@
 # Prerequisites
 
 ## Skills you should already have
-- Comfortable writing Python (functions, classes, virtual environments, packages).
+- Comfortable writing Python (functions, classes, virtual environments, packages). Coming from Java, C#, JavaScript or another language? Work through sessions 01–08 of the [Python to AI Engineering Bridge](https://github.com/sanjaynegi-ai/python-ai-engineering-bridge) at your own pace: it's written for experienced engineers and skips what you already know.
 - Everyday Git: branches, pull requests, resolving simple conflicts.
 - You have deployed a web service or API before, in any language.
 - Basic command line and HTTP/REST.

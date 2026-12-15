@@ -2,6 +2,8 @@
 
 Welcome to the AI Engineering & FDE Program. This page is your guide for the whole program: what to do first, how pre-work and each week work, and where to get help. It takes about 10 minutes to read; keep it bookmarked.
 
+*Not enrolled yet? You're welcome to read on; [here's what enrolled learners get](README.md#what-enrolled-learners-get).*
+
 > This program is built for experienced engineers, in small batches. By the end you'll be able to walk into a client, scope an AI problem, pick the cheapest approach that works, deploy it reproducibly, prove it works with evaluations, notice when it degrades, and lead the response when it does.
 > — Sanjay Negi, your mentor
 
@@ -52,6 +54,9 @@ Your private repositories are named `<course-repository>-<cohort>-<your-github-u
 ## Before week 1: pre-work and setup
 **Why:** week 1 starts straight on AI engineering, and your capstone is deployed with the same tools. Pre-work makes sure your tools and foundations are ready, so the live sessions can go deeper. You don't need prior ML, Docker, Kubernetes or Terraform experience: the labs teach them step by step.
 
+### Is your Python ready?
+You'll use coding assistants throughout the program, but you must still be able to read, review and debug every line you submit. If Python isn't yet comfortable, work through sessions 01–08 of the [Python to AI Engineering Bridge](https://github.com/sanjaynegi-ai/python-ai-engineering-bridge) at your own pace, ideally before week 3. It's written for experienced engineers coming from other languages.
+
 ### Setup (about 1 hour)
 1. Read [setup/prerequisites.md](setup/prerequisites.md): accounts, machine and tools. Every lab also opens in a ready-made **dev container** (a pre-configured development environment in VS Code or GitHub Codespaces), so you install very little yourself.
 2. Read [setup/api-keys-and-costs.md](setup/api-keys-and-costs.md): how to keep spending near ₹0.
@@ -70,12 +75,12 @@ Each repository's README tells you how to open it and which lab comes first.
 
 **About timing.** Aim to finish pre-work by the **end of week 2**; your cohort's exact date is on the learning platform. It overlaps the start of the program on purpose, because pre-work spans the year-end holidays. If you haven't finished by then, that's fine: keep going, mention it in your WhatsApp group, and we'll review pre-work together in the week 2 sessions and plan any remaining steps with you. The readiness checks and `ms0` aren't part of your score. We recommend completing them because your capstone uses exactly these skills.
 
-## Every week (7–9 hours: 3 live, the rest at your own pace)
+## Every week (7–9 hours: 3 live, 4–6 self-study)
 | When | Where | What |
 |---|---|---|
-| Before your first session of the week | Learning platform → COURSES | Watch the week's short videos or read the notes; answer the check questions |
-| Your batch's live sessions | Learning platform → WORKSHOPS (Zoom) | Concepts, design exercises and a failure clinic, with your pod. Recordings appear under COURSES |
-| During the week | Your module's lab repository on GitHub | Do the week's lab and open a pull request. Public tests run on every push, so you get feedback as you work |
+| Before your first session of the week (self-study) | Learning platform → COURSES | Read the week's short notes and curated videos; answer the check questions |
+| Your batch's live sessions (**live**, 3 hours) | Learning platform → WORKSHOPS (Zoom) | Concepts, design exercises and a failure clinic, with your pod. Recordings appear under COURSES |
+| During the week (self-study) | Your module's lab repository on GitHub | Do the week's lab and open a pull request. Public tests run on every push, so you get feedback as you work |
 | During the week | Learning platform → COURSES | Take the weekly quiz: two attempts, best counts, explanations as soon as you submit |
 | Every two weeks | Your capstone repository | Open the milestone pull request (`ms1`–`ms8`); a member of your pod reviews it |
 | Sunday 23:59 IST after the week | — | The week's lab, quiz and any milestone are due |
@@ -98,4 +103,7 @@ Twelve months of fortnightly group sessions, about 26 in all, with architecture 
 
 ---
 
-*Not enrolled in a cohort?* A self-paced version (SP1–SP4) is coming soon. Until it opens, [join the free community](https://learn.sanjaynegi.in/l/adff39aacd) for free bootcamps and early access.
+### Reading this before enrolling?
+Everything on this page is open, so you can see exactly how the program runs. What's behind the enrolment is the part that does the teaching: [see what enrolled learners get](README.md#what-enrolled-learners-get), then [check batches and timings](https://sanjaynegi.in/programs/?utm_source=github&utm_medium=course-hub&utm_campaign=start-here).
+
+Not ready for a cohort? A self-paced version (SP1–SP4) is coming soon. Until it opens, [join the free community](https://learn.sanjaynegi.in/l/adff39aacd) for free bootcamps and early access.

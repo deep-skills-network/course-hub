@@ -2,20 +2,23 @@
 
 All course code lives in the [`deep-skills-network`](https://github.com/deep-skills-network) GitHub organization. Each repository is small enough to clone and finish in a sitting or a week. There is deliberately no single giant repo.
 
-Repositories marked *planned* don't exist yet. A repository name followed by **`**`** is real and private: the
-link works, but only once you're an enrolled or registered learner — everyone else sees GitHub's ordinary
-"page not found". [Register for the course →](https://sanjaynegi.in/programs/) to get access
-([what enrolled learners get](README.md#what-enrolled-learners-get)). Repositories not yet built are named
-without a link. `shared-toolkit`, the masterclass demo and the OpenAI Agents SDK course are public: anyone can
-read, run and install them.
+Repositories marked *planned* don't exist yet — everything else below is real, and **every name you see is
+what's actually running the course.** A name followed by **`**`** is private: curious visitors see GitHub's
+ordinary "page not found", not what's inside. What opens once you're registered differs by repo: for the
+handbook and its hands-on companion, the link above opens the repo itself, straight to your cohort team; for
+everything else, enrolling gives you your own private copy of it, not the template shown here (see
+[what enrolled learners get](README.md#what-enrolled-learners-get) and "How learner access works" below).
+[Register for the course →](https://sanjaynegi.in/programs/). Repositories not yet built are named without a
+link. `shared-toolkit`, the masterclass demo and the OpenAI Agents SDK course are public: anyone can read, run
+and install them.
 
 | Repository | Purpose | Visibility | Status |
 |---|---|---|---|
 | `course-hub` (this repo) | Program overview, syllabus, setup, radar, case library | Public | Live |
-| `prework-infra-bootcamp` | P1: Docker, GitHub Actions, Terraform on AWS, Kubernetes (kind); four practice labs and the P1 readiness check | Learners | Live |
-| `prework-ml-foundations` | P2: classical ML baselines, per-language metrics, leakage; two practice labs and the P2 readiness check | Learners | Live |
-| `m01-llm-internals-and-framing` | M01: four labs, handouts, incident replays, session outlines | Learners | Live |
-| `m02-ml-vs-genai-baselines` | M02: three labs, handouts, incident replays, session outlines | Learners | Live |
+| [`prework-infra-bootcamp`](https://github.com/deep-skills-network/prework-infra-bootcamp)`**` | P1: Docker, GitHub Actions, Terraform on AWS, Kubernetes (kind); four practice labs and the P1 readiness check | Learners | Live |
+| [`prework-ml-foundations`](https://github.com/deep-skills-network/prework-ml-foundations)`**` | P2: classical ML baselines, per-language metrics, leakage; two practice labs and the P2 readiness check | Learners | Live |
+| [`m01-llm-internals-and-framing`](https://github.com/deep-skills-network/m01-llm-internals-and-framing)`**` | M01: four labs, handouts, incident replays, session outlines | Learners | Live |
+| [`m02-ml-vs-genai-baselines`](https://github.com/deep-skills-network/m02-ml-vs-genai-baselines)`**` | M02: three labs, handouts, incident replays, session outlines | Learners | Live |
 | `m03-rag-done-right` | M03 | Learners | Planned |
 | `m04-evals-and-agents` | M04 | Learners | Planned |
 | `m05-llmops-cicd` | M05 | Learners | Planned |
@@ -24,7 +27,7 @@ read, run and install them.
 | `m08-fde-in-practice` | M08 | Learners | Planned |
 | [`ai-engineering-handbook`](https://github.com/deep-skills-network/ai-engineering-handbook)`**` | The companion book, *Earn Its Place*: 21 chapters, quick-revision notes and a reference part, complete (v1.0); session notes added as each cohort runs. Read it directly; no copy needed | Learners | Live |
 | [`kesari-logistics-build`](https://github.com/deep-skills-network/kesari-logistics-build)`**` | Hands-on build companion to the handbook: build a production-grade RAG + multi-agent system from a greenfield project, one version at a time, matching the handbook's chapters. Self-directed and ungraded — no sessions, no grading, no deadline | Learners | Live |
-| `capstone-template` | Template your capstone repository is created from; you tag milestones `ms0`–`ms8` as you reach them | Learners | Live |
+| [`capstone-template`](https://github.com/deep-skills-network/capstone-template)`**` | Template your capstone repository is created from; you tag milestones `ms0`–`ms8` as you reach them | Learners | Live |
 | [`shared-toolkit`](https://github.com/deep-skills-network/shared-toolkit) | Reusable eval harness, tracing setup, Terraform modules, fault-injection library, practice fault packs, quiz exporter | Public | Live |
 | [`masterclass-why-ai-demos-fail`](https://github.com/deep-skills-network/masterclass-why-ai-demos-fail) | Masterclass demo: four production failures of a RAG assistant and the controls that fix them, with a learner guide and exercises | Public | Live |
 | [`openai-agents-sdk`](https://github.com/deep-skills-network/openai-agents-sdk) | Self-paced course: build, evaluate, secure and deploy an agentic research assistant with the OpenAI Agents SDK, comparing six workflow patterns, with autograded exercises and eval gates in CI. Deploys to Vercel today; authentication and an AWS deployment are planned | Public | Live |

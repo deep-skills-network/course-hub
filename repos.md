@@ -17,8 +17,8 @@ and install them.
 | `course-hub` (this repo) | Program overview, syllabus, setup, radar, case library | Public | Live |
 | [`prework-infra-bootcamp`](https://github.com/deep-skills-network/prework-infra-bootcamp)`**` | P1: Docker, GitHub Actions, Terraform on AWS, Kubernetes (kind); four practice labs and the P1 readiness check | Learners | Live |
 | [`prework-ml-foundations`](https://github.com/deep-skills-network/prework-ml-foundations)`**` | P2: classical ML baselines, per-language metrics, leakage; two practice labs and the P2 readiness check | Learners | Live |
-| [`m01-llm-internals-and-framing`](https://github.com/deep-skills-network/m01-llm-internals-and-framing)`**` | M01: four labs, handouts, incident replays, session outlines | Learners | Live |
-| [`m02-ml-vs-genai-baselines`](https://github.com/deep-skills-network/m02-ml-vs-genai-baselines)`**` | M02: three labs, handouts, incident replays, session outlines | Learners | Live |
+| [`m01-llm-internals-and-framing`](https://github.com/deep-skills-network/m01-llm-internals-and-framing)`**` | M01: ten self-study lessons, four labs, handouts, incident replays, session outlines | Learners | Live |
+| [`m02-ml-vs-genai-baselines`](https://github.com/deep-skills-network/m02-ml-vs-genai-baselines)`**` | M02: eight self-study lessons, three labs, handouts, incident replays, session outlines | Learners | Live |
 | `m03-rag-done-right` | M03 | Learners | Planned |
 | `m04-evals-and-agents` | M04 | Learners | Planned |
 | `m05-llmops-cicd` | M05 | Learners | Planned |
@@ -40,6 +40,7 @@ Instructor-only repositories (solutions, graded quizzes, hidden tests and game-d
 mNN-<slug>/
 ├── README.md          # objectives, prerequisites, time and cost estimates, video links
 ├── .devcontainer/     # one-click environment (Codespaces or local)
+├── lessons/           # self-study lessons: predict, learn, try it at ₹0, check yourself
 ├── labs/              # one self-contained folder per lab: starting code + instructions
 ├── notes/             # session notes and slide outlines
 ├── handouts/          # cheat sheets and one-pagers

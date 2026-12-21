@@ -6,7 +6,7 @@
 - You have deployed a web service or API before, in any language.
 - Basic command line and HTTP/REST.
 
-You do **not** need prior ML, Docker, Kubernetes or Terraform experience. The pre-work modules (P1, P2) cover them, and each ends with a self-check so you know you're ready.
+You do **not** need prior ML, Docker, Kubernetes or Terraform experience. The pre-work modules (P1, P2) cover them, and each ends with a readiness check so you know you're ready.
 
 ## Accounts
 | Account | Why | Notes |
@@ -27,10 +27,22 @@ You do **not** need prior ML, Docker, Kubernetes or Terraform experience. The pr
 | VS Code (or another editor with dev container support) | Opening labs in a ready-made environment |
 | Docker Desktop, Podman, or Rancher Desktop | Running containers and dev containers locally |
 | [uv](https://docs.astral.sh/uv/) | Running labs outside the container. It installs the right Python (3.13) and each repo's locked dependencies with `uv sync` |
-| Ollama (or another local model runner) | Free local-model path for labs |
+| Ollama (or another local model runner) | Free local-model path for labs. See "Local models" below |
 | Terraform, `kubectl`, kind, AWS CLI | Introduced in P1; installed inside the dev container too |
 
 The dev container in each lab repository includes everything a lab needs, so local installs are a convenience, not a requirement.
+
+## Local models
+The labs run on small local models through Ollama, at ₹0. Install [Ollama](https://ollama.com/download), start it, and pull the models that the module repositories' `config/models.yaml` names (about 2.5 GB in all):
+
+```bash
+ollama pull llama3.2:1b     # M01 and M02: the local LLM
+ollama pull bge-m3          # M02: the embedding model
+```
+
+The name you pull must match `model` (or `embed_model`) in that repository's `config/models.yaml` exactly; if you change it there, pull that one instead. Check it with `ollama list`. Each module's README says how the code reaches Ollama from its dev container.
+
+The hosted path (an API key in `COURSE_API_KEY`, with the calls capped in `config/models.yaml`) is an optional comparison in some labs, not a replacement for the local model: the M01 and M02 labs that call a model run on the local one either way. Set a hard spending limit with your provider before you create the key ([API keys and costs](api-keys-and-costs.md)).
 
 ## Before week 1 checklist
 - [ ] GitHub username sent; invitation to the cohort team accepted

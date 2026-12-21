@@ -15,7 +15,7 @@ This repository is the open front door: syllabus, setup guides, policies and the
 - **Judgment before tools.** You will learn when *not* to use GenAI. Classical ML, rules, or no automation at all is often the right answer, and you'll prove it with cost and accuracy data.
 - **Production failure is the curriculum.** Every module includes deliberately broken systems to diagnose and fix. Most failures are *silent*: the service returns HTTP 200 with a wrong answer.
 - **One evolving capstone.** Instead of disconnected toy projects, you build one system for 16 weeks, then defend it to a "client" while we inject faults into it.
-- **Fast, automatic feedback.** Quizzes and labs are graded automatically, usually within minutes, and every answer comes with an explanation, so you always know where you stand.
+- **Fast, automatic feedback.** Quizzes are scored instantly and labs are graded automatically, usually within an hour, and every answer comes with an explanation, so you always know where you stand.
 - **Foundations over hype.** Roughly 50% durable foundations, 35% patterns, 15% specific tools. A quarterly [technology radar](radar/README.md) keeps the tool layer current.
 
 ## Two ways to learn

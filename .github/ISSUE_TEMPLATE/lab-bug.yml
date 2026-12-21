@@ -28,6 +28,12 @@ body:
         - Local model
         - Paid API
         - Not relevant
+  - type: input
+    id: pr
+    attributes:
+      label: Your pull request
+      description: Link to the pull request in your own repository, if there is one, and whether the grader commented
+      placeholder: https://github.com/deep-skills-network/<your-repo>/pull/3, grader commented "Not yet"
   - type: textarea
     id: what
     attributes:
@@ -40,3 +46,11 @@ body:
       label: Error output or workflow log
       description: Remove any API keys before pasting
       render: shell
+  - type: checkboxes
+    id: safe
+    attributes:
+      label: Before you submit
+      description: This repository is public.
+      options:
+        - label: I've removed API keys and tokens, and haven't pasted my solution code
+          required: true

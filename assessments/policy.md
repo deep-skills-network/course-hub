@@ -32,7 +32,7 @@ Completing all four courses earns the program certificate.
 Grading is automatic so you get feedback fast, whatever the time of day.
 
 - **Quizzes** are scored instantly in the learning platform.
-- **Labs and milestones:** public tests run on every push for instant feedback. When you open your pull request, a separate grader runs the official public and hidden tests and posts your result as a comment, usually within an hour. Editing the tests in your repository doesn't change your grade.
+- **Labs and milestones:** public tests run on every push for instant feedback. When you add the `submit` label to your pull request, a separate grader runs the official public and hidden tests and posts your result as a comment, usually within an hour. Submit one lab per pull request, and push to the same pull request to resubmit ([how submitting works](../setup/troubleshooting.md#submitting-and-getting-graded)). Editing the tests in your repository doesn't change your grade.
 - **Written answers and designs** are scored against the published rubrics by peers and by an AI model that we calibrate against human-scored examples before each cohort. For designs, the AI score is one of four scores and the median counts. Your submissions are sent only to AI providers whose terms exclude training on submitted data.
 - **Appeals:** if you think a score is wrong, appeal in the learning platform within 7 days. Labs are re-run and designs get an extra peer review; anything still unresolved goes to the mentor.
 

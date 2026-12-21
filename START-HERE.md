@@ -46,6 +46,7 @@ Your private repositories are named `<course-repository>-<cohort>-<your-github-u
 ## How we support you
 - **A small batch and a pod.** You're never working alone.
 - **Questions, any time.** Ask in your batch's WhatsApp group or on the learning platform. Someone in your pod, or your mentor, will help.
+- **Help yourself first.** Every lab has hints and a troubleshooting table, and [If you're stuck](setup/troubleshooting.md) covers the rest. You can finish every lab on your own.
 - **Office hours.** Your batch agrees the timing with your mentor.
 - **Fast feedback.** Lab feedback runs on every push, and submissions are graded automatically, usually within an hour.
 - **Recordings for life.** Every live session is recorded and stays available to you under COURSES.
@@ -55,25 +56,26 @@ Your private repositories are named `<course-repository>-<cohort>-<your-github-u
 **Why:** week 1 starts straight on AI engineering, and your capstone is deployed with the same tools. Pre-work makes sure your tools and foundations are ready, so the live sessions can go deeper. You don't need prior ML, Docker, Kubernetes or Terraform experience: the labs teach them step by step.
 
 ### Is your Python ready?
-You'll use coding assistants throughout the program, but you must still be able to read, review and debug every line you submit. If Python isn't yet comfortable, work through sessions 01–08 of the [Python to AI Engineering Bridge](https://github.com/sanjaynegi-ai/python-ai-engineering-bridge) at your own pace, ideally before week 3. It's written for experienced engineers coming from other languages.
+You'll use coding assistants throughout the program, but you must still be able to read, review and debug every line you submit. If Python isn't yet comfortable, work through sessions 01–08 of the [Python to AI Engineering Bridge](https://github.com/sanjaynegi-ai/python-ai-engineering-bridge) at your own pace, ideally before you start P2. It's written for experienced engineers coming from other languages.
 
 ### Setup (about 1 hour)
 1. Read [setup/prerequisites.md](setup/prerequisites.md): accounts, machine and tools. Every lab also opens in a ready-made **dev container** (a pre-configured development environment in VS Code or GitHub Codespaces), so you install very little yourself.
 2. Read [setup/api-keys-and-costs.md](setup/api-keys-and-costs.md): how to keep spending near ₹0.
 3. Create an **AWS account** with a billing alert. Your capstone deploys to AWS, and light course use normally stays within the free tier.
 4. Read the [assessment policy](assessments/policy.md): how grading, extensions and the use of AI tools work.
+5. Skim [If you're stuck](setup/troubleshooting.md): how submitting works, and what to do when something doesn't work.
 
 ### Pre-work (do these in order, in your own repositories)
-| Order | Repository | What you do | Time |
-|---|---|---|---|
-| 1 | `prework-infra-bootcamp` (**P1**) | Labs P1.1–P1.4, then the P1 readiness check | 8–12 hours |
-| 2 | `prework-ml-foundations` (**P2**) | Labs P2.1–P2.2, then the P2 readiness check, which is about spotting a model that only *looks* accurate | 8–12 hours |
-| 3 | Your capstone repository | Follow its README to set it up and deploy its skeleton: milestone **`ms0`** | A few hours |
-| — | Learning platform → COURSES | The **diagnostic quiz**: 30 questions, not scored. You take it again at the end, so you can see how far you've come | About 30 minutes |
+| Order | Repository | What you do | You're done when | Time |
+|---|---|---|---|---|
+| 0 | Learning platform → COURSES | The **diagnostic quiz**: 30 questions, not scored. Take it before you start P1, so the comparison at the end is honest. You take it again at the end, so you can see how far you've come | You've submitted it | About 30 minutes |
+| 1 | `prework-infra-bootcamp` (**P1**) | Labs P1.1–P1.4, then the P1 readiness check | The grader comments **Passed** on your `p1-gate` pull request | 8–12 hours |
+| 2 | `prework-ml-foundations` (**P2**) | Labs P2.1–P2.2, then the P2 readiness check, which is about spotting a model that only *looks* accurate | The grader comments **Passed** on your `p2-gate` pull request | 8–12 hours |
+| 3 | Your capstone repository | Follow its README to set it up and deploy its skeleton: milestone **`ms0`** | CI is green and your deployed `/health` URL answers `ok` | A few hours |
 
 Each repository's README tells you how to open it and which lab comes first.
 
-**About timing.** Aim to finish pre-work by the **end of week 2**; your cohort's exact date is on the learning platform. It overlaps the start of the program on purpose, because pre-work spans the year-end holidays. If you haven't finished by then, that's fine: keep going, mention it in your WhatsApp group, and we'll review pre-work together in the week 2 sessions and plan any remaining steps with you. The readiness checks and `ms0` aren't part of your score. We recommend completing them because your capstone uses exactly these skills.
+**About timing.** Aim to finish pre-work by the **end of week 2**; your cohort's exact date is on the learning platform. It overlaps the start of the program on purpose, because pre-work spans the year-end holidays. If you haven't finished by then, that's fine: keep going, mention it in your WhatsApp group, and we'll review pre-work together in the week 2 sessions and plan any remaining steps with you. Working on your own? When the grader says **Not yet**, use the lab's checklist, hints and troubleshooting table, push a fix and it's graded again; there's no limit on attempts. The readiness checks and `ms0` aren't part of your score. We recommend completing them because your capstone uses exactly these skills.
 
 ## Every week (7–9 hours: 3 live, 4–6 self-study)
 | When | Where | What |
@@ -85,11 +87,15 @@ Each repository's README tells you how to open it and which lab comes first.
 | Every two weeks | Your capstone repository | Open the milestone pull request (`ms1`–`ms8`); a member of your pod reviews it |
 | Sunday 23:59 IST after the week | — | The week's lab, quiz and any milestone are due |
 
-**Submitting a lab or milestone:** open a pull request, add the label `submit`, and add one line in the description about any significant AI help. The course grader runs the official tests, including hidden ones on inputs you haven't seen, and posts your result as a comment, usually within an hour. You can push fixes and resubmit until the deadline.
+**Submitting a lab or milestone:** do each lab on its own branch and open a pull request into your repository's `main`. Add the label `submit`, and add one line in the description about any significant AI help. The course grader checks every hour, runs the official tests, including hidden ones on inputs you haven't seen, and posts your result as a comment. Two rules catch people out:
+- **One lab per pull request.** The grader works out which lab you submitted from the files you changed, so a pull request that changes two lab folders isn't graded, and no comment tells you so.
+- **To resubmit, push a fix to the same pull request.** It's graded again at the new commit; you don't need to re-add the label. You can do this until the deadline.
+
+When a lab has passed, merge its pull request and start the next lab from `main`. The full rules, and what to do if no comment arrives, are in [If you're stuck](setup/troubleshooting.md#submitting-and-getting-graded).
 
 **If you fall behind:**
 - You have **one no-questions-asked one-week extension** to use during the program, on any lab, quiz or milestone. Use the form under COURSES.
-- If you miss a session, watch the recording and post your question in the WhatsApp group.
+- If you miss a session, watch the recording under COURSES, then do the session's exercises from the module repository's `notes/` and `case-studies/` folders. Post any question in the WhatsApp group.
 - If a deadline passes, you'll get a friendly reminder and a check-in from your pod. That's support, not a penalty.
 
 ## Weeks 15–16: game day and capstone defense
@@ -99,7 +105,7 @@ A **game day** on your own deployed system, then your **capstone defense**: a re
 Twelve months of fortnightly group sessions, about 26 in all, with architecture reviews, incident teardowns, technology radar briefings and demos. You may also copy your capstone to your own GitHub account and make it public for your portfolio.
 
 ## Keep handy
-[Syllabus](syllabus/README.md) · [Glossary](glossary.md) · [Repository map](repos.md) · [Technology radar](radar/README.md) · [Case library](case-library/README.md)
+[Syllabus](syllabus/README.md) · [If you're stuck](setup/troubleshooting.md) · [Glossary](glossary.md) · [Repository map](repos.md) · [Technology radar](radar/README.md) · [Case library](case-library/README.md)
 
 ---
 

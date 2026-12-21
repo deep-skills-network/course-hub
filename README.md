@@ -29,7 +29,7 @@ This repository is the open front door: syllabus, setup guides, policies and the
 | Self-paced work | 4–6 hrs/week | ~7–9 hrs/week |
 | Capstone | One system built across all modules, defended at the end | A mini-capstone per course, which is also your final practical |
 | Failure training | Live failure clinics + game days on your own system | Break-fix labs + incident replays |
-| After the course | 12 months of fortnightly alumni sessions | Community channel. The 12-month alumni year unlocks when you complete all four courses, or as an upgrade |
+| After the course | The Guild: 12 months of fortnightly alumni sessions | Community channel. The Guild unlocks when you complete all four courses, or as an upgrade |
 | Details | [syllabus/cohort-16-week.md](syllabus/cohort-16-week.md) | [syllabus/self-paced-sp1-sp4.md](syllabus/self-paced-sp1-sp4.md) |
 
 Please be realistic about time. Both formats ask for about **7–9 hours per week** in total. Learners who plan for that finish; learners who plan for 3 usually don't.

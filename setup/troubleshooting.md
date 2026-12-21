@@ -31,7 +31,7 @@ These rules are the same in every lab repository.
 | Tests show "skipped" | A tool the test needs (often Docker) isn't running where you ran them. In the dev container you should see no skipped tests; rebuild the container if you do |
 | The dev container fails to build | Run **Dev Containers: Rebuild Container** from the VS Code command palette. Check Docker Desktop is running and has at least 8 GB of memory |
 | A codespace is slow or runs out of space | Create it with 4 cores. Delete codespaces you no longer use; stopped codespaces still count against your storage |
-| `Connection refused` when a lab calls the local model | Ollama isn't running, or isn't reachable from where your code runs. Start it (`ollama serve`, or open the Ollama app) and check `curl <base_url>/api/tags`, using the `base_url` in the lab's `config/models.yaml`. The repository README says how to reach it from a dev container |
+| `Connection refused` when a lab calls the local model | Ollama isn't running, or isn't reachable from where your code runs. Start it (`ollama serve`, or open the Ollama app) and check `curl <base_url>/api/tags`, using the `base_url` in the repository's `config/models.yaml`. The repository README says how to reach it from a dev container |
 | `COURSE_API_KEY` not set | Only needed for the optional hosted path. `.env` isn't loaded for you: use `uv run --env-file .env ...`, or `export COURSE_API_KEY=...` in the same terminal |
 | AWS `ExpiredToken` | Your sign-in session expired. Run `aws sso login` (add `--use-device-code` in a codespace) |
 | Terraform says a resource "already exists" | Terraform's state file was lost (often a deleted codespace). Delete the resource in the AWS console, or `terraform import` it, then apply again |

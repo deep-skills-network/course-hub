@@ -9,7 +9,7 @@ Every lab states its expected cost up front. Our target is **under ₹100 (about
 4. **Prefer the local path** for exploration. Switch to a paid model only when a lab says the comparison matters.
 
 ## Choosing a model in a lab
-Each lab has one configuration file, `config/models.yaml`, where you choose the provider and model. It always lists a local fallback. You never edit code to switch models.
+Each lab repository has one configuration file, `config/models.yaml` at its root, where you choose the provider and model for all its labs. It always lists a local fallback. You never edit code to switch models.
 
 ## Cloud spending
 - Use free tiers or credits, and create a **budget alert** on day one.

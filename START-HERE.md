@@ -15,6 +15,25 @@ Welcome to the AI Engineering & FDE Program. This page is your guide for the who
 
 That's all you need to do today. Everything else on this page you can do at your own pace.
 
+## If you're learning self-paced
+The self-paced courses (SP1–SP4) aren't open yet: [they're coming soon](syllabus/self-paced-sp1-sp4.md). This order is for anyone who has access to the repositories and works through them alone, without live sessions or a pod. Everything is graded automatically, so you never wait for anyone. Do the steps in order:
+
+| Step | What you do | You're done when |
+|---|---|---|
+| 1 | Setup: read [Before week 1](#before-week-1-pre-work-and-setup) below and work through the [prerequisites](setup/prerequisites.md) | A lab repository opens in a dev container and a local model answers a prompt (the [checklist](setup/prerequisites.md#before-week-1-checklist)) |
+| 2 | The **diagnostic quiz** under COURSES | You've submitted it |
+| 3 | P1 in `prework-infra-bootcamp` | The grader comments **Passed** on your `p1-gate` pull request |
+| 4 | P2 in `prework-ml-foundations` | The grader comments **Passed** on your `p2-gate` pull request |
+| 5 | Capstone `ms0`, in your capstone repository | CI is green and your deployed `/health` URL answers `ok` |
+| 6 | Each module in turn (M01, then M02, …): follow the **self-paced order** section in the module repository's README | Every lab's pull request has a **Passed** comment, and you've taken the module's quizzes under COURSES |
+| 7 | After each module, its capstone milestone (`ms1` after M01, `ms2` after M02, …) | The milestone's checks are green and your pull request description has your self-review |
+
+- **Your pace, not the calendar.** The weekly table, live sessions and Sunday deadlines further down are for cohort learners. Block fixed time in your calendar instead: about 7–9 hours a week.
+- **No pod?** Where a step asks for a pod-mate's review, write a short self-review in your pull request description instead; each repository says what to cover. The [assessment policy](assessments/policy.md#fully-self-paced-each-of-sp1sp4) has the self-paced rules.
+- **Modules are released as they're ready.** M01 and M02 are available now; the rest follow. Click **Watch** on this repository to hear about updates: the [repository map](repos.md) changes when a module is released, and its repository then appears in the `deep-skills-network` organization's repository list.
+- **Stuck?** Go down the list in [If you're stuck](setup/troubleshooting.md). You can finish every lab on your own.
+- **Optional, any time:** the handbook (read each part after its module) and `kesari-logistics-build` (an ungraded hands-on build), both described in [Where things live](#where-things-live).
+
 ## Words you'll see
 | Term | Meaning |
 |---|---|
@@ -41,7 +60,7 @@ The [glossary](glossary.md) has the technical terms.
 | **This repository** (`course-hub`) | The syllabus, setup guides, policies, glossary, technology radar and case library |
 | **The handbook** (`ai-engineering-handbook` on GitHub) | *Earn Its Place*, the companion book: 21 chapters following one system from first idea to hand-over, one-page quick-revision notes, a reference part, and session notes added as the cohort runs. The whole book is available now; read each part after its module, at your own pace. Click **Watch** on the repository to hear about corrections and new session notes |
 
-Your private repositories are named `<course-repository>-<cohort>-<your-github-username>`; for example, `prework-ml-foundations-cohort-2027-01-asha-dev`. Find them in your GitHub invitations, or in the `deep-skills-network` organization's repository list once you've accepted.
+Your private repositories are named `<course-repository>-<cohort>-<your-github-username>`; for example, `prework-ml-foundations-<cohort>-asha-dev`, where `<cohort>` is the ID your invitation shows. Find them in your GitHub invitations, or in the `deep-skills-network` organization's repository list once you've accepted.
 
 ## How we support you
 - **A small batch and a pod.** You're never working alone.
@@ -61,7 +80,7 @@ You'll use coding assistants throughout the program, but you must still be able 
 ### Setup (about 1 hour)
 1. Read [setup/prerequisites.md](setup/prerequisites.md): accounts, machine and tools. Every lab also opens in a ready-made **dev container** (a pre-configured development environment in VS Code or GitHub Codespaces), so you install very little yourself.
 2. Read [setup/api-keys-and-costs.md](setup/api-keys-and-costs.md): how to keep spending near ₹0.
-3. Create an **AWS account** with a billing alert. Your capstone deploys to AWS, and light course use normally stays within the free tier.
+3. Create an **AWS account** with a billing alert. Your capstone deploys to AWS, and light course use normally stays within the free tier. Step by step, including signing in the AWS CLI: the "Set up AWS once" section of lab P1.3's README in `prework-infra-bootcamp` (about 20 minutes).
 4. Read the [assessment policy](assessments/policy.md): how grading, extensions and the use of AI tools work.
 5. Skim [If you're stuck](setup/troubleshooting.md): how submitting works, and what to do when something doesn't work.
 
@@ -82,10 +101,10 @@ Each repository's README tells you how to open it and which lab comes first.
 |---|---|---|
 | Before your first session of the week (self-study) | Learning platform → COURSES | Read the week's short notes and curated videos; answer the check questions |
 | Your batch's live sessions (**live**, 3 hours) | Learning platform → WORKSHOPS (Zoom) | Concepts, design exercises and a failure clinic, with your pod. Recordings appear under COURSES |
-| During the week (self-study) | Your module's lab repository on GitHub | Do the week's lab and open a pull request. Public tests run on every push, so you get feedback as you work |
+| During the week (self-study) | Your module's lab repository on GitHub | Do the week's labs, in the order the module's README lists them, with one pull request per lab. Public tests run on every push, so you get feedback as you work |
 | During the week | Learning platform → COURSES | Take the weekly quiz: two attempts, best counts, explanations as soon as you submit |
 | Every two weeks | Your capstone repository | Open the milestone pull request (`ms1`–`ms8`); a member of your pod reviews it |
-| Sunday 23:59 IST after the week | — | The week's lab, quiz and any milestone are due |
+| Sunday 23:59 IST after the week | — | The week's labs, quiz and any milestone are due |
 
 **Submitting a lab or milestone:** do each lab on its own branch and open a pull request into your repository's `main`. Add the label `submit`, and add one line in the description about any significant AI help. The course grader checks every hour, runs the official tests, including hidden ones on inputs you haven't seen, and posts your result as a comment. Two rules catch people out:
 - **One lab per pull request.** The grader works out which lab you submitted from the files you changed, so a pull request that changes two lab folders isn't graded, and no comment tells you so.

@@ -7,7 +7,7 @@ Assessments here exist mainly to help you learn. Retrieval practice and feedback
 | Component | When | Weight | How it's assessed |
 |---|---|---|---|
 | Diagnostic pre-test | Before week 1 | 0% | 30 questions; repeated at the end to measure your progress |
-| Pre-work readiness checks (P1, P2) and capstone `ms0` | Aim for the end of week 2 | 0% | The grader comments feedback on your pull request. Recommended, because your capstone builds on these skills; any gaps are reviewed together in the week 2 sessions |
+| Pre-work readiness checks (P1, P2) and capstone `ms0` | Aim for the end of week 2 | 0% | The grader comments feedback on your pull request. Recommended, because your capstone builds on these skills; any gaps are reviewed together in the week 2 sessions (working on your own: use each lab's checklist, hints and troubleshooting table, and resubmit as often as you need) |
 | Live session check-ins | Every session | 0% | Short polls, for participation and feedback |
 | Weekly quizzes | Weekly | 15% | 10–12 scenario questions, two attempts (best counts), including three review items from earlier modules. Scored instantly |
 | Labs | Weekly | 20% | Autograded with public and hidden tests; pass/fail with credit for stretch goals |
@@ -27,6 +27,8 @@ Assessments here exist mainly to help you learn. Retrieval practice and feedback
 
 Completing all four courses earns the program certificate.
 
+Self-paced courses have no pod, so there are no peer reviews, no game day and no live defense. Wherever a cohort learner gets a pod-mate's review, you write a short self-review in your pull request description instead, against the rubric or checklist that the module or capstone repository gives. The cohort rules above don't change.
+
 ## How grading works
 
 Grading is automatic so you get feedback fast, whatever the time of day.
@@ -41,7 +43,7 @@ Grading is automatic so you get feedback fast, whatever the time of day.
 - Cohort milestones are due at the end of their module's second week. Self-paced learners on a monthly start date get weekly soft deadlines.
 - You can resubmit a lab as often as you like until the deadline.
 - One no-questions-asked extension of one week is available per learner: once during the cohort program, or once per course for self-paced learners. Use the extension form in the learning platform; it applies automatically.
-- If you miss a deadline or two sessions in a row, you'll get an automatic reminder, then a nudge from your pod buddy. If it happens again, the mentor will get in touch. That's support, not a penalty.
+- If you miss a deadline or two sessions in a row, you'll get an automatic reminder, then a nudge from someone in your pod. If it happens again, the mentor will get in touch. That's support, not a penalty.
 
 ## Using AI tools
 You're training to work alongside AI tools, so using them is allowed and expected: coding agents, chat assistants, anything. The rules:

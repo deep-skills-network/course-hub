@@ -8,6 +8,7 @@ Terms used across the course. Short definitions here; each is taught properly in
 | **Agent** | A system where the model chooses which steps and tools to use. Compare *workflow*. | M04 |
 | **AI gateway** | A central layer in front of model providers for auth, quotas, routing, fallback, caching, redaction and cost attribution | M05 |
 | **Autograder** | Automated tests that check a lab submission's behaviour | All |
+| **Break-fix lab** | An autograded lab that hands you a broken system: you make the symptom go away, add an automated check, and show that the check catches the fault | Across the course |
 | **Canary release** | Sending a small share of traffic to a new version before full rollout | M05 |
 | **Cascade** | Routing most traffic to a cheap model and escalating only low-confidence cases to an expensive one | M02 |
 | **Chunking** | Splitting documents into pieces for indexing and retrieval | M03 |
@@ -24,10 +25,11 @@ Terms used across the course. Short definitions here; each is taught properly in
 | **Game day** | A planned exercise where faults are injected into a running system to practise detection and response | M08 |
 | **Groundedness / faithfulness** | Whether an answer is supported by the retrieved sources | M03 |
 | **Guardrails** | Checks on inputs and outputs: validation, PII redaction, topic limits, policy enforcement | M06 |
-| **Guild** | Twelve months of fortnightly group sessions after the cohort program: architecture reviews, incident teardowns, radar briefings and demos | After the program |
+| **Guild** | The alumni program: twelve months of fortnightly group sessions after the cohort program (self-paced learners unlock it by finishing all four courses): architecture reviews, incident teardowns, radar briefings and demos | After the program |
 | **Hallucination** | Fluent output that isn't supported by facts or sources | M01 |
 | **Harness** | The code around a model: the agent loop, context assembly, tools, retries, verification | M04 |
 | **Hidden tests** | Autograder tests you can't see, run by the official grader so that passing reflects the skill rather than the visible tests | All |
+| **Hint ladder** | The three hints under **Hints** in each lab's README, each giving a little more help than the one before. Open them one at a time | All |
 | **HITL** | Human in the loop: a person approves, corrects or decides at defined points | M02, M04 |
 | **Hybrid search** | Combining keyword search (such as BM25) with vector search | M03 |
 | **Idempotency** | An operation that has the same effect if run once or several times | M04 |
@@ -57,6 +59,7 @@ Terms used across the course. Short definitions here; each is taught properly in
 | **Silent failure** | A failure where the system keeps responding normally but the answers are wrong | All |
 | **SLO / SLI** | Service level objective (the target) and indicator (the measured value) | M06 |
 | **Solution ladder** | Our decision framework: no automation → rules → classical ML → small model → LLM → RAG → workflow → agent → multi-agent | M01, M02 |
+| **Spec-driven development** | Writing down precisely what "done" means before a coding agent writes the code, then reviewing its work against that spec with tests and evals. See *ADLC* | M01 |
 | **Temperature** | A sampling setting; higher values give more varied output | M01 |
 | **Token** | The unit of text a model reads and writes; also the unit of most API pricing | M01 |
 | **Tracing** | Recording each step of a request (retrieval, prompt, model call, tools) with timings, tokens and cost | M06 |

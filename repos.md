@@ -58,7 +58,7 @@ Each lab folder has its own starting point, so you can start any lab even if you
 - **You submit by pull request.** Open one pull request per lab or milestone, and add the label `submit`. A lab's pull request should change files in that lab's folder only. Put a one-line note on any significant AI assistance in the description. [How submitting works](setup/troubleshooting.md#submitting-and-getting-graded).
 - **Feedback is instant; grading is automatic.** Public tests run on every push so you can see how you're doing. The official grade comes from a separate grader that also runs hidden tests; the result is posted as a comment on your pull request, usually within an hour, and recorded in the learning platform.
 - **What you keep.** After the course you may copy your capstone to your own account and make it public for your portfolio. Lab repositories stay private so solutions don't circulate.
-- **Cohort learners** keep read access to the module repositories through the alumni year. **Self-paced learners** keep access to the courses they've bought.
+- **Cohort learners** keep read access to the module repositories through the Guild, the 12-month alumni program. **Self-paced learners** keep access to the courses they've bought.
 
 The capstone template deploys to **AWS** (Lambda + ECR, built with Terraform, region `ap-south-1`); use your own AWS account with a budget alert.
 

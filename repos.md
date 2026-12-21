@@ -2,15 +2,13 @@
 
 All course code lives in the [`deep-skills-network`](https://github.com/deep-skills-network) GitHub organization. Each repository is small enough to clone and finish in a sitting or a week. There is deliberately no single giant repo.
 
-Repositories marked *planned* don't exist yet — everything else below is real, and **every name you see is
-what's actually running the course.** A name followed by **`**`** is private: curious visitors see GitHub's
-ordinary "page not found", not what's inside. What opens once you're registered differs by repo: for the
-handbook and its hands-on companion, the link above opens the repo itself, straight to your cohort team; for
-everything else, enrolling gives you your own private copy of it, not the template shown here (see
-[what enrolled learners get](README.md#what-enrolled-learners-get) and "How learner access works" below).
-[Register for the course →](https://sanjaynegi.in/programs/). Repositories not yet built are named without a
-link. `shared-toolkit`, the masterclass demo and the OpenAI Agents SDK course are public: anyone can read, run
-and install them.
+How to read the table:
+- **A name with a link exists; a name without one is planned.**
+- **`**` means private.** Until you have access you'll see GitHub's ordinary "page not found".
+- **The handbook and `kesari-logistics-build` you read directly**, through your cohort team. For every other learner repository, enrolling gives you **your own private copy**, not the template linked here (see [what enrolled learners get](README.md#what-enrolled-learners-get) and "How learner access works" below).
+- `shared-toolkit`, the masterclass demo and the OpenAI Agents SDK course are public: anyone can read, run and install them.
+
+[Register for the course →](https://sanjaynegi.in/programs/)
 
 | Repository | Purpose | Visibility | Status |
 |---|---|---|---|
@@ -57,7 +55,7 @@ Each lab folder has its own starting point, so you can start any lab even if you
 ## How learner access works
 
 - **Your repositories are created for you.** When you enrol (cohort) or buy a course (self-paced), we create your own private copies inside the `deep-skills-network` organization: one for each pre-work and module repository, plus your capstone, named `<course-repo>-<cohort>-<your-github-username>`. You get write access; there's nothing to fork or set up.
-- **You submit by pull request.** Open one pull request per lab or milestone. Put a one-line note on any significant AI assistance in the description.
+- **You submit by pull request.** Open one pull request per lab or milestone, and add the label `submit`. A lab's pull request should change files in that lab's folder only. Put a one-line note on any significant AI assistance in the description. [How submitting works](setup/troubleshooting.md#submitting-and-getting-graded).
 - **Feedback is instant; grading is automatic.** Public tests run on every push so you can see how you're doing. The official grade comes from a separate grader that also runs hidden tests; the result is posted as a comment on your pull request, usually within an hour, and recorded in the learning platform.
 - **What you keep.** After the course you may copy your capstone to your own account and make it public for your portfolio. Lab repositories stay private so solutions don't circulate.
 - **Cohort learners** keep read access to the module repositories through the alumni year. **Self-paced learners** keep access to the courses they've bought.

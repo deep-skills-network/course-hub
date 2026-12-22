@@ -17,8 +17,8 @@ How to read the table:
 | [`prework-ml-foundations`](https://github.com/deep-skills-network/prework-ml-foundations)`**` | P2: classical ML baselines, per-language metrics, leakage; two practice labs and the P2 readiness check | Learners | Live |
 | [`m01-llm-internals-and-framing`](https://github.com/deep-skills-network/m01-llm-internals-and-framing)`**` | M01: ten self-study lessons, four labs, handouts, incident replays, session outlines | Learners | Live |
 | [`m02-ml-vs-genai-baselines`](https://github.com/deep-skills-network/m02-ml-vs-genai-baselines)`**` | M02: eight self-study lessons, three labs, handouts, incident replays, session outlines | Learners | Live |
-| `m03-rag-done-right` | M03 | Learners | Planned |
-| `m04-evals-and-agents` | M04 | Learners | Planned |
+| [`m03-rag-done-right`](https://github.com/deep-skills-network/m03-rag-done-right)`**` | M03: ten self-study lessons, three labs, handouts, incident replays, a design case, session outlines | Learners | Live |
+| [`m04-evals-and-agents`](https://github.com/deep-skills-network/m04-evals-and-agents)`**` | M04: nine self-study lessons, five labs, handouts, incident replays, a design case, session outlines | Learners | Live |
 | `m05-llmops-cicd` | M05 | Learners | Planned |
 | `m06-observability-guardrails` | M06 | Learners | Planned |
 | `m07-drift-and-online-evals` | M07 | Learners | Planned |

@@ -19,7 +19,7 @@ How to read the table:
 | [`m02-ml-vs-genai-baselines`](https://github.com/deep-skills-network/m02-ml-vs-genai-baselines)`**` | M02: eight self-study lessons, three labs, handouts, incident replays, session outlines | Learners | Live |
 | [`m03-rag-done-right`](https://github.com/deep-skills-network/m03-rag-done-right)`**` | M03: ten self-study lessons, three labs, handouts, incident replays, a design case, session outlines | Learners | Live |
 | [`m04-evals-and-agents`](https://github.com/deep-skills-network/m04-evals-and-agents)`**` | M04: nine self-study lessons, five labs, handouts, incident replays, a design case, session outlines | Learners | Live |
-| `m05-llmops-cicd` | M05 | Learners | Planned |
+| [`m05-llmops-cicd`](https://github.com/deep-skills-network/m05-llmops-cicd)`**` | M05: nine self-study lessons, four labs, handouts, incident replays, a design case, session outlines | Learners | Live |
 | `m06-observability-guardrails` | M06 | Learners | Planned |
 | `m07-drift-and-online-evals` | M07 | Learners | Planned |
 | `m08-fde-in-practice` | M08 | Learners | Planned |

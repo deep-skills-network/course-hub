@@ -21,7 +21,7 @@ How to read the table:
 | [`m04-evals-and-agents`](https://github.com/deep-skills-network/m04-evals-and-agents)`**` | M04: nine self-study lessons, five labs, handouts, incident replays, a design case, session outlines | Learners | Live |
 | [`m05-llmops-cicd`](https://github.com/deep-skills-network/m05-llmops-cicd)`**` | M05: nine self-study lessons, four labs, handouts, incident replays, a design case, session outlines | Learners | Live |
 | [`m06-observability-guardrails`](https://github.com/deep-skills-network/m06-observability-guardrails)`**` | M06: nine self-study lessons, four labs, handouts, incident replays, a design case, session outlines | Learners | Live |
-| `m07-drift-and-online-evals` | M07 | Learners | Planned |
+| [`m07-drift-and-online-evals`](https://github.com/deep-skills-network/m07-drift-and-online-evals)`**` | M07: nine self-study lessons, four labs, handouts, case studies, a design case, session outlines | Learners | Live |
 | `m08-fde-in-practice` | M08 | Learners | Planned |
 | [`ai-engineering-handbook`](https://github.com/deep-skills-network/ai-engineering-handbook)`**` | The companion book, *Earn Its Place*: 21 chapters, quick-revision notes and a reference part, complete (v1.0); session notes added as each cohort runs. Read it directly; no copy needed | Learners | Live |
 | [`kesari-logistics-build`](https://github.com/deep-skills-network/kesari-logistics-build)`**` | Hands-on build companion to the handbook: build a production-grade RAG + multi-agent system from a greenfield project, one version at a time, matching the handbook's chapters. Self-directed and ungraded — no sessions, no grading, no deadline | Learners | Live |

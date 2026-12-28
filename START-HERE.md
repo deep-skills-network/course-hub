@@ -57,10 +57,11 @@ The [glossary](glossary.md) has the technical terms.
 | **The learning platform** (via [sanjaynegi.in](https://sanjaynegi.in) → **Login**) | **WORKSHOPS:** live sessions and Zoom links. **COURSES:** recordings, the week's videos and notes, quizzes, and forms such as extensions |
 | **Your batch's WhatsApp group** | Announcements, questions, and arranging office hours |
 | **GitHub** (`deep-skills-network` organization) | Your labs and your capstone, in **your own private repositories**. You open pull requests there and receive feedback |
+| **Your cohort hub** (`<cohort>-hub` on GitHub) | Each week's pre-reads, session notes, quiz and labs to do, in one place for every batch of your cohort |
 | **This repository** (`course-hub`) | The syllabus, setup guides, policies, glossary, technology radar and case library |
 | **The handbook** (`ai-engineering-handbook` on GitHub) | *Earn Its Place*, the companion book: 21 chapters following one system from first idea to hand-over, one-page quick-revision notes, a reference part, and session notes added as the cohort runs. The whole book is available now; read each part after its module, at your own pace. Click **Watch** on the repository to hear about corrections and new session notes |
 
-Your private repositories are named `<course-repository>-<cohort>-<your-github-username>`; for example, `prework-ml-foundations-<cohort>-asha-dev`, where `<cohort>` is the ID your invitation shows. Find them in your GitHub invitations, or in the `deep-skills-network` organization's repository list once you've accepted.
+Your private repositories are named with a short prefix, your cohort ID and your GitHub username; for example, `m01-cohort-2027-01-asha-dev`, where `cohort-2027-01` is the ID your invitation shows. Find them in your GitHub invitations, or in the `deep-skills-network` organization's repository list once you've accepted. The [browsing path](repos.md#your-browsing-path) lists every repository you'll use, in order, and which ones are private.
 
 ## How we support you
 - **A small batch and a pod.** You're never working alone.

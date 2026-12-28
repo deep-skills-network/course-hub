@@ -2,10 +2,33 @@
 
 All course code lives in the [`deep-skills-network`](https://github.com/deep-skills-network) GitHub organization. Each repository is small enough to clone and finish in a sitting or a week. There is deliberately no single giant repo.
 
+## Your browsing path
+
+If you're enrolled, these are the repositories you'll use, in the order you'll need them. Your own copies are created for you after you accept the GitHub invitation (see "How learner access works" below).
+
+| Step | Repo | What it's for | Access |
+|---|---|---|---|
+| 1 | `course-hub` (this repo) | Start here: [START-HERE](START-HERE.md), the [syllabus](syllabus/README.md), [setup](setup/prerequisites.md) and [policies](assessments/policy.md) | Public |
+| 2 | Your cohort hub, `<cohort>-hub` | Every week in one place: pre-reads before the sessions, notes after them, the week's quiz and the labs to do. Shared by every batch of your cohort | Private, enrolled learners |
+| 3 | `p1-<cohort>-<your-username>` | Pre-work P1, infra bootcamp: Docker, CI, Terraform on AWS, Kubernetes, and the P1 readiness check | Private, your own copy |
+| 4 | `p2-<cohort>-<your-username>` | Pre-work P2, ML foundations: classical baselines, honest metrics, leakage, and the P2 readiness check | Private, your own copy |
+| 5 | `capstone-<cohort>-<your-username>` | The one system you build across all 16 weeks: `ms0` during pre-work, then a milestone every two weeks | Private, your own copy |
+| 6 | `m01-<cohort>-<your-username>`, then `m02-…` to `m08-…` | One repo per module, with its lessons, labs and handouts: M01 in weeks 1–2, M02 in weeks 3–4, and so on. Each module's copy is created when the module is released | Private, your own copy |
+| 7 | [`ai-engineering-handbook`](https://github.com/deep-skills-network/ai-engineering-handbook) | *Earn Its Place*, the companion book. Read each part after its module | Private, enrolled learners |
+| 8 | [`kesari-logistics-build`](https://github.com/deep-skills-network/kesari-logistics-build) | Optional hands-on build companion to the handbook; ungraded | Private, enrolled learners |
+
+`<cohort>` is the ID your invitation shows and `<your-username>` is your GitHub username. For example, `asha-dev` in cohort `cohort-2027-01` has a cohort hub called `cohort-2027-01-hub` and does M01 in `m01-cohort-2027-01-asha-dev`.
+
+**Submitting:** in your own copies, open one pull request per lab or milestone and add the label `submit`; the grader posts your result as a comment on the pull request ([how submitting works](setup/troubleshooting.md#submitting-and-getting-graded)).
+
+Self-paced learners use the same path without step 2: the pre-reads are the module repository's `lessons/` and `handouts/`, and the quizzes are under **COURSES** on the learning platform.
+
+## Every repository
+
 How to read the table:
-- **A name with a link exists; a name without one is planned.**
+- **A name with a link exists; a name without one is planned.** The cohort hub is the exception: it exists, but its name depends on your cohort.
 - **`**` means private.** Until you have access you'll see GitHub's ordinary "page not found".
-- **The handbook and `kesari-logistics-build` you read directly**, through your cohort team. For every other learner repository, enrolling gives you **your own private copy**, not the template linked here (see [what enrolled learners get](README.md#what-enrolled-learners-get) and "How learner access works" below).
+- **Your cohort hub, the handbook and `kesari-logistics-build` you read directly**, through your cohort team. For every other learner repository, enrolling gives you **your own private copy**, not the template linked here (see [what enrolled learners get](README.md#what-enrolled-learners-get) and "How learner access works" below).
 - `shared-toolkit`, the masterclass demo and the OpenAI Agents SDK course are public: anyone can read, run and install them.
 
 [Register for the course →](https://sanjaynegi.in/programs/)
@@ -13,6 +36,7 @@ How to read the table:
 | Repository | Purpose | Visibility | Status |
 |---|---|---|---|
 | `course-hub` (this repo) | Program overview, syllabus, setup, radar, case library | Public | Live |
+| `<cohort>-hub`, for example `cohort-2027-01-hub` `**` | Your cohort's weekly pre-reads, session notes, quizzes and labs list, shared by all its batches. One per cohort | Learners | Live |
 | [`prework-infra-bootcamp`](https://github.com/deep-skills-network/prework-infra-bootcamp)`**` | P1: Docker, GitHub Actions, Terraform on AWS, Kubernetes (kind); four practice labs and the P1 readiness check | Learners | Live |
 | [`prework-ml-foundations`](https://github.com/deep-skills-network/prework-ml-foundations)`**` | P2: classical ML baselines, per-language metrics, leakage; two practice labs and the P2 readiness check | Learners | Live |
 | [`m01-llm-internals-and-framing`](https://github.com/deep-skills-network/m01-llm-internals-and-framing)`**` | M01: ten self-study lessons, four labs, handouts, incident replays, session outlines | Learners | Live |
@@ -54,7 +78,7 @@ Each lab folder has its own starting point, so you can start any lab even if you
 
 ## How learner access works
 
-- **Your repositories are created for you.** When you enrol (cohort) or buy a course (self-paced), we create your own private copies inside the `deep-skills-network` organization: one for each pre-work and module repository, plus your capstone, named `<course-repo>-<cohort>-<your-github-username>`. You get write access; there's nothing to fork or set up.
+- **Your repositories are created for you.** When you enrol (cohort) or buy a course (self-paced), we create your own private copies inside the `deep-skills-network` organization: one for each pre-work and module repository, plus your capstone. Each is named with a short prefix (`p1`, `p2`, `m01` to `m08`, `capstone`), then your cohort ID and your GitHub username, such as `m01-cohort-2027-01-asha-dev`. You get write access; there's nothing to fork or set up.
 - **You submit by pull request.** Open one pull request per lab or milestone, and add the label `submit`. A lab's pull request should change files in that lab's folder only. Put a one-line note on any significant AI assistance in the description. [How submitting works](setup/troubleshooting.md#submitting-and-getting-graded).
 - **Feedback is instant; grading is automatic.** Public tests run on every push so you can see how you're doing. The official grade comes from a separate grader that also runs hidden tests; the result is posted as a comment on your pull request, usually within an hour, and recorded in the learning platform.
 - **What you keep.** After the course you may copy your capstone to your own account and make it public for your portfolio. Lab repositories stay private so solutions don't circulate.
@@ -63,3 +87,5 @@ Each lab folder has its own starting point, so you can start any lab even if you
 The capstone template deploys to **AWS** (Lambda + ECR, built with Terraform, region `ap-south-1`); use your own AWS account with a budget alert.
 
 We don't use GitHub Classroom, which GitHub shut down in August 2026. Templates, teams and Actions-based grading do the same job with standard GitHub features, and repository creation is automated for you.
+
+**Private repos open only for registered learners.** If one shows GitHub's 404 page, accept your GitHub invitation, or write to support@sanjaynegi.in.

@@ -9,8 +9,10 @@ Two things to know before you start:
 
 | Invitation | What it gives you | How it arrives |
 |---|---|---|
-| **To join the `deep-skills-network` organization** (through your cohort team) | Your cohort hub (`<cohort>-hub`), the handbook `ai-engineering-handbook`, and `kesari-logistics-build` | One email: "invited you to join the deep-skills-network organization" |
-| **To collaborate on a repository** | Each of your own copies (`p1-…`, `p2-…`, `capstone-…`, `m01-…`, `m02-…` and later modules as they're released), and `knowledge-assistant-build` | One email per repository: "invited you to collaborate on …" |
+| **To join the `deep-skills-network` organization** (through your cohort team) | Your cohort hub (`<cohort>-hub`), the handbook `ai-engineering-handbook`, `kesari-logistics-build` and `knowledge-assistant-build` | One email: "invited you to join the deep-skills-network organization" |
+| **To collaborate on a repository** | Each of your own copies (`p1-…`, `p2-…`, `capstone-…`, `m01-…`, `m02-…` and later modules as they're released) | One email per repository: "invited you to collaborate on …" |
+
+Some learners also received a separate repository invitation for `knowledge-assistant-build`. If you have one, accept it as well; it gives the same access as the team.
 
 `<cohort>` is the ID in your invitation and `<your-username>` is your GitHub username. For example, `asha-dev` in cohort `cohort-2027-01` has `cohort-2027-01-hub` and `m01-cohort-2027-01-asha-dev`. The [repository map](../repos.md#your-browsing-path) lists every repository you'll use, in order.
 

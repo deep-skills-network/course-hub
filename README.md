@@ -15,7 +15,7 @@ This repository is the open front door: syllabus, setup guides, policies and the
 - **Judgment before tools.** You will learn when *not* to use GenAI. Classical ML, rules, or no automation at all is often the right answer, and you'll prove it with cost and accuracy data.
 - **Production failure is the curriculum.** Every module includes deliberately broken systems to diagnose and fix. Most failures are *silent*: the service returns HTTP 200 with a wrong answer.
 - **One evolving capstone.** Instead of disconnected toy projects, you build one system for 16 weeks, then defend it to a "client" while we inject faults into it.
-- **Fast, automatic feedback.** Quizzes are scored instantly and labs are graded automatically, usually within an hour, and every answer comes with an explanation, so you always know where you stand.
+- **Fast, automatic feedback.** Quizzes are scored instantly and labs are graded automatically, usually within 4 hours, and every answer comes with an explanation, so you always know where you stand.
 - **Foundations over hype.** Roughly 50% durable foundations, 35% patterns, 15% specific tools. A quarterly [technology radar](radar/README.md) keeps the tool layer current.
 
 ## Two ways to learn
@@ -40,7 +40,7 @@ This repository is public. Enrolling unlocks the private material, all of it bui
 
 | You get | What it is |
 |---|---|
-| **Private lab repositories, one per module** | Pre-work P1 and P2, then M01–M08, each copied into your own GitHub repository. Graded automatically, including hidden tests on inputs you haven't seen, with feedback on your pull request, usually within an hour. Released module by module as the cohort runs |
+| **Private lab repositories, one per module** | Pre-work P1 and P2, then M01–M08, each copied into your own GitHub repository. Graded automatically, including hidden tests on inputs you haven't seen, with feedback on your pull request, usually within 4 hours. Released module by module as the cohort runs |
 | ***Earn Its Place*, the companion system-design handbook** | 21 chapters following one system from "is AI even the right tool?" to hand-over: the trade-offs, the numbers, the decision records, and a design exercise with a model answer at the end of every chapter. Plus one-page quick-revision notes and a reference part: checklists, cost worksheet, failure-mode catalogue |
 | **Session notes and handouts** | What to read before each live session, the handouts used in it, and notes added as your cohort runs |
 | **Weekly quizzes** | Scenario questions with an explanation for every answer; two attempts, best counts |

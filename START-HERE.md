@@ -69,7 +69,7 @@ Your private repositories are named with a short prefix, your cohort ID and your
 - **Questions, any time.** Ask in your batch's WhatsApp group or on the learning platform. Someone in your pod, or your mentor, will help.
 - **Help yourself first.** Every lab has hints and a troubleshooting table, and [If you're stuck](setup/troubleshooting.md) covers the rest. You can finish every lab on your own.
 - **Office hours.** Your batch agrees the timing with your mentor.
-- **Fast feedback.** Lab feedback runs on every push, and submissions are graded automatically, usually within an hour.
+- **Fast feedback.** Lab feedback runs on every push, and submissions are graded automatically, usually within 4 hours.
 - **Recordings for life.** Every live session is recorded and stays available to you under COURSES.
 - **The Guild.** Twelve months of continued sessions after the program.
 
@@ -108,7 +108,7 @@ Each repository's README tells you how to open it and which lab comes first.
 | Every two weeks | Your capstone repository | Open the milestone pull request (`ms1`–`ms8`); a member of your pod reviews it |
 | Sunday 23:59 IST after the week | — | The week's labs, quiz and any milestone are due |
 
-**Submitting a lab or milestone:** do each lab on its own branch and open a pull request into your repository's `main`. Add the label `submit`, and add one line in the description about any significant AI help. The course grader checks every hour, runs the official tests, including hidden ones on inputs you haven't seen, and posts your result as a comment. Two rules catch people out:
+**Submitting a lab or milestone:** do each lab on its own branch and open a pull request into your repository's `main`. Add the label `submit`, and add one line in the description about any significant AI help. The course grader checks every 4 hours, runs the official tests, including hidden ones on inputs you haven't seen, and posts your result as a comment. Two rules catch people out:
 - **One lab per pull request.** The grader works out which lab you submitted from the files you changed, so a pull request that changes two lab folders isn't graded, and no comment tells you so.
 - **To resubmit, push a fix to the same pull request.** It's graded again at the new commit; you don't need to re-add the label. You can do this until the deadline.
 

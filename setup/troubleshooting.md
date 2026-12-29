@@ -23,7 +23,7 @@ These rules are the same in every lab repository.
 |---|---|
 | You can't see the program under COURSES after signing in | Sign in with the phone number you enrolled with. If it still doesn't show, write to the support address on [sanjaynegi.in](https://sanjaynegi.in) |
 | The GitHub invitation link says it's expired | Invitations expire after 7 days. Ask for a new one the same way you sent your GitHub username |
-| You accepted the invitation but can't see your repositories | Open the `deep-skills-network` organization page while signed in to the GitHub account whose username you sent. |
+| You accepted the invitation but can't see your repositories | Open the `deep-skills-network` organization page while signed in to the GitHub account whose username you sent. There are two kinds of invitation to accept; [Opening your private repositories](private-repo-access.md) walks you through both, in the browser and on the command line |
 | No `submit` label in your repository | Create it: **Issues → Labels → New label**, named `submit` |
 | No grader comment after 2 hours | Check that the pull request is open, has the `submit` label, and changes files in one lab folder only. Then push a new commit to it |
 | "Grading did not finish" comment | Push a fix (or an empty commit: `git commit --allow-empty -m retry && git push`). If it happens twice, open a lab issue |

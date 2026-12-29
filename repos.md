@@ -4,7 +4,7 @@ All course code lives in the [`deep-skills-network`](https://github.com/deep-ski
 
 ## Your browsing path
 
-If you're enrolled, these are the repositories you'll use, in the order you'll need them. Your own copies are created for you after you accept the GitHub invitation (see "How learner access works" below).
+If you're enrolled, these are the repositories you'll use, in the order you'll need them. Your own copies are created for you after you accept the GitHub invitation (see "How learner access works" below). To accept your invitations, find these repositories and clone them on Windows or Mac, follow [Opening your private repositories](setup/private-repo-access.md).
 
 | Step | Repo | What it's for | Access |
 |---|---|---|---|
@@ -90,4 +90,4 @@ The capstone template deploys to **AWS** (Lambda + ECR, built with Terraform, re
 
 We don't use GitHub Classroom, which GitHub shut down in August 2026. Templates, teams and Actions-based grading do the same job with standard GitHub features, and repository creation is automated for you.
 
-**Private repos open only for registered learners.** If one shows GitHub's 404 page, accept your GitHub invitation, or write to support@sanjaynegi.in.
+**Private repos open only for registered learners.** If one shows GitHub's 404 page, follow [Opening your private repositories](setup/private-repo-access.md): it covers accepting both kinds of GitHub invitation, finding your repositories and cloning them on Windows or Mac. Still stuck? Write to support@sanjaynegi.in.

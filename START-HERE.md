@@ -11,7 +11,7 @@ Welcome to the AI Engineering & FDE Program. This page is your guide for the who
 1. **Sign in to the learning platform.** Go to [sanjaynegi.in](https://sanjaynegi.in) and click **Login** at the top right; it opens the learning platform in a new tab. Sign in with the phone number you enrolled with and the one-time code you receive. Bookmark sanjaynegi.in: it's your way in every time. (Direct link, if you ever need it: [learn.sanjaynegi.in](https://learn.sanjaynegi.in).)
 2. **Check what you can see.** Your live sessions and their Zoom links are under **WORKSHOPS**; the program, recordings and quizzes are under **COURSES**.
 3. **Join your batch's WhatsApp group.** You'll be added after enrolment. Announcements are posted there and on the learning platform.
-4. **Send your GitHub username** in the WhatsApp group, then **accept the email invitation** to the `deep-skills-network` organization on GitHub. Your private repositories are created for you after that.
+4. **Send your GitHub username** in the WhatsApp group, then **accept the email invitations** on GitHub: one to join the `deep-skills-network` organization, and one for each repository you're given. Your private repositories are created for you after that. [Opening your private repositories](setup/private-repo-access.md) walks you through it.
 
 That's all you need to do today. Everything else on this page you can do at your own pace.
 
@@ -62,7 +62,7 @@ The [glossary](glossary.md) has the technical terms.
 | **The RAG build course** (`knowledge-assistant-build` on GitHub) | Turn a deliberately broken RAG assistant into a production-ready one by fixing 201 real production problems, one chapter at a time, in your own private fork. Use it alongside M03 |
 | **The handbook** (`ai-engineering-handbook` on GitHub) | *Earn Its Place*, the companion book: 21 chapters following one system from first idea to hand-over, one-page quick-revision notes, a reference part, and session notes added as the cohort runs. The whole book is available now; read each part after its module, at your own pace. Click **Watch** on the repository to hear about corrections and new session notes |
 
-Your private repositories are named with a short prefix, your cohort ID and your GitHub username; for example, `m01-cohort-2027-01-asha-dev`, where `cohort-2027-01` is the ID your invitation shows. Find them in your GitHub invitations, or in the `deep-skills-network` organization's repository list once you've accepted. The [browsing path](repos.md#your-browsing-path) lists every repository you'll use, in order, and which ones are private.
+Your private repositories are named with a short prefix, your cohort ID and your GitHub username; for example, `m01-cohort-2027-01-asha-dev`, where `cohort-2027-01` is the ID your invitation shows. Find them in your GitHub invitations, or in the `deep-skills-network` organization's repository list once you've accepted. [Opening your private repositories](setup/private-repo-access.md) shows you, step by step on Windows or Mac, how to accept your invitations, find these repositories and clone them. The [browsing path](repos.md#your-browsing-path) lists every repository you'll use, in order, and which ones are private.
 
 ## How we support you
 - **A small batch and a pod.** You're never working alone.

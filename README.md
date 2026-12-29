@@ -97,7 +97,7 @@ The [technology radar](radar/2026-Q4.md) tracks the OWASP Top 10 for Agentic App
 
 1. Read the [prerequisites](setup/prerequisites.md) and set up your accounts and tools.
 2. Review [API keys and costs](setup/api-keys-and-costs.md). Every lab has a low-cost or free local-model path.
-3. See the [repository map](repos.md) to understand how the course code is organised.
+3. See the [repository map](repos.md) to understand how the course code is organised. Enrolled learners: [open your private repositories](setup/private-repo-access.md) step by step, on Windows or Mac.
 4. Keep the [glossary](glossary.md) handy.
 
 ## Repository contents
@@ -106,7 +106,7 @@ The [technology radar](radar/2026-Q4.md) tracks the OWASP Top 10 for Agentic App
 |---|---|
 | [`START-HERE.md`](START-HERE.md) | Your path through the program, step by step |
 | [`syllabus/`](syllabus/) | Week-by-week plans for both formats |
-| [`setup/`](setup/) | Prerequisites, accounts, budgets |
+| [`setup/`](setup/) | Prerequisites, accounts, budgets, [opening your private repositories](setup/private-repo-access.md) |
 | [`repos.md`](repos.md) | Map of every course repository and how access works |
 | [`glossary.md`](glossary.md) | Terms used across the course |
 | [`radar/`](radar/) | Quarterly technology radar: what to adopt, trial, assess or hold |

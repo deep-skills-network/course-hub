@@ -13,7 +13,7 @@ You can get through every lab on your own. When something doesn't work, go down 
 These rules are the same in every lab repository.
 
 - **One lab per pull request.** Do each lab on its own branch from an up-to-date `main`, and open a pull request into your repository's `main`. The pull request should change files inside one lab's folder (`labs/<lab-folder>/`) only. The grader works out which lab you submitted from the files you changed, so a pull request that changes two lab folders, or none, isn't graded, and no comment tells you so. The title doesn't matter.
-- **To submit, add the label `submit`.** The grader checks every hour and comments **Passed** or **Not yet** on your pull request.
+- **To submit, add the label `submit`.** The grader checks every 4 hours and comments **Passed** or **Not yet** on your pull request.
 - **To resubmit, push a fix to the same pull request.** It's graded again at the new commit. You don't need to remove or re-add the label.
 - **Once it has passed, merge the pull request** into your `main`, then start the next lab from `main`.
 
@@ -25,7 +25,7 @@ These rules are the same in every lab repository.
 | The GitHub invitation link says it's expired | Invitations expire after 7 days. Ask for a new one the same way you sent your GitHub username |
 | You accepted the invitation but can't see your repositories | Open the `deep-skills-network` organization page while signed in to the GitHub account whose username you sent. There are two kinds of invitation to accept; [Opening your private repositories](private-repo-access.md) walks you through both, in the browser and on the command line |
 | No `submit` label in your repository | Create it: **Issues → Labels → New label**, named `submit` |
-| No grader comment after 2 hours | Check that the pull request is open, has the `submit` label, and changes files in one lab folder only. Then push a new commit to it |
+| No grader comment after 5 hours | Check that the pull request is open, has the `submit` label, and changes files in one lab folder only. Then push a new commit to it |
 | "Grading did not finish" comment | Push a fix (or an empty commit: `git commit --allow-empty -m retry && git push`). If it happens twice, open a lab issue |
 | Feedback check never starts, or stays queued | The organization may have used its GitHub Actions minutes for the month. Run the tests locally with the command in the lab's README; the grader still grades your submission |
 | Tests show "skipped" | A tool the test needs (often Docker) isn't running where you ran them. In the dev container you should see no skipped tests; rebuild the container if you do |

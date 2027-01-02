@@ -17,6 +17,7 @@ If you're enrolled, these are the repositories you'll use, in the order you'll n
 | 7 | [`knowledge-assistant-build`](https://github.com/deep-skills-network/knowledge-assistant-build) | The Enterprise Knowledge Assistant build course: turn a deliberately broken RAG app into a production-ready one by fixing 201 real production problems, one chapter at a time. Use it alongside M03 (RAG); you work in your own private fork of it | Private, enrolled learners |
 | 8 | [`ai-engineering-handbook`](https://github.com/deep-skills-network/ai-engineering-handbook) | *Earn Its Place*, the companion book. Read each part after its module | Private, enrolled learners |
 | 9 | [`kesari-logistics-build`](https://github.com/deep-skills-network/kesari-logistics-build) | Optional hands-on build companion to the handbook; ungraded | Private, enrolled learners |
+| 10 | [`rag-design-track`](https://github.com/deep-skills-network/rag-design-track) | The design half of M03: 18 short chapters that take a bank assistant from one large prompt to a design you can defend, one component at a time. Ungraded; use it alongside M03 | Private, enrolled learners |
 
 `<cohort>` is the ID your invitation shows and `<your-username>` is your GitHub username. For example, `asha-dev` in cohort `cohort-2027-01` has a cohort hub called `cohort-2027-01-hub` and does M01 in `m01-cohort-2027-01-asha-dev`.
 
@@ -29,7 +30,7 @@ Self-paced learners use the same path without step 2: the pre-reads are the modu
 How to read the table:
 - **A name with a link exists; a name without one is planned.** The cohort hub is the exception: it exists, but its name depends on your cohort.
 - **`**` means private.** Until you have access you'll see GitHub's ordinary "page not found".
-- **Your cohort hub, the handbook, `kesari-logistics-build` and `knowledge-assistant-build` you read directly**, through your cohort team (for `knowledge-assistant-build`, you then work in a private fork). For every other learner repository, enrolling gives you **your own private copy**, not the template linked here (see [what enrolled learners get](README.md#what-enrolled-learners-get) and "How learner access works" below).
+- **Your cohort hub, the handbook, `kesari-logistics-build`, `knowledge-assistant-build` and `rag-design-track` you read directly**, through your cohort team (for `knowledge-assistant-build`, you then work in a private fork). For every other learner repository, enrolling gives you **your own private copy**, not the template linked here (see [what enrolled learners get](README.md#what-enrolled-learners-get) and "How learner access works" below).
 - `shared-toolkit`, the masterclass demo and the OpenAI Agents SDK course are public: anyone can read, run and install them.
 
 [Register for the course →](https://sanjaynegi.in/programs/)
@@ -50,6 +51,7 @@ How to read the table:
 | [`m08-fde-in-practice`](https://github.com/deep-skills-network/m08-fde-in-practice)`**` | M08: nine self-study lessons, four labs, handouts, case studies, a design case, session outlines | Learners | Live |
 | [`ai-engineering-handbook`](https://github.com/deep-skills-network/ai-engineering-handbook)`**` | The companion book, *Earn Its Place*: 21 chapters, quick-revision notes and a reference part, complete (v1.0); session notes added as each cohort runs. Read it directly; no copy needed | Learners | Live |
 | [`knowledge-assistant-build`](https://github.com/deep-skills-network/knowledge-assistant-build)`**` | The Enterprise Knowledge Assistant build course: a working internal RAG assistant that starts deliberately broken, and 201 chapters that each find and fix one real production problem (access control, injection defences, caching, streaming, privacy, cost tracking, incident drills), all tested and tagged `rag-001` to `rag-201`. Runs locally with no paid API keys | Learners | Live |
+| [`rag-design-track`](https://github.com/deep-skills-network/rag-design-track)`**` | RAG design track for M03: 18 chapters, each adding one component only after showing the failure that needs it, with a harder design review question in the first 17. Read it directly; no copy needed. Ungraded | Learners | Live |
 | [`kesari-logistics-build`](https://github.com/deep-skills-network/kesari-logistics-build)`**` | Hands-on build companion to the handbook: build a production-grade RAG + multi-agent system from a greenfield project, one version at a time, matching the handbook's chapters. Self-directed and ungraded — no sessions, no grading, no deadline | Learners | Live |
 | [`capstone-template`](https://github.com/deep-skills-network/capstone-template)`**` | Template your capstone repository is created from; you tag milestones `ms0`–`ms8` as you reach them | Learners | Live |
 | [`shared-toolkit`](https://github.com/deep-skills-network/shared-toolkit) | Reusable eval harness, tracing setup, Terraform modules, fault-injection library, practice fault packs, quiz exporter | Public | Live |

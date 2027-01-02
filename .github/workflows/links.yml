@@ -25,6 +25,6 @@ jobs:
             --accept 200,206,429
             --exclude-path .github
             --exclude 'linkedin\.com'
-            --exclude 'github\.com/deep-skills-network/(ai-engineering-handbook|kesari-logistics-build|knowledge-assistant-build|prework-infra-bootcamp|prework-ml-foundations|m0[1-8]-[a-z-]+|capstone-template)'
+            --exclude 'github\.com/deep-skills-network/(ai-engineering-handbook|kesari-logistics-build|knowledge-assistant-build|rag-design-track|prework-infra-bootcamp|prework-ml-foundations|m0[1-8]-[a-z-]+|capstone-template)'
             './**/*.md'
           fail: true
